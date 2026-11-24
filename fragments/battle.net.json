@@ -57,15 +57,6 @@
         ]
       }
     },
-    {
-      "id": "cod_promo_tab",
-      "requires": {
-        "all_of": [
-          {"begin": "2026-10-23T04:00:00Z", "end": "2026-10-26T16:00:00Z", "type": "server_time"},
-          {"exclude": "CN", "type": "login_region"}
-        ]
-      }
-    },
     {"id": "blizzard_profiles", "requires": {"exclude": "CN", "type": "login_region"}},
     {"id": "chat_giphy", "requires": {"exclude": "CN", "type": "login_region"}},
     {"id": "channels_dry_run", "requires": {"exclude": "CN", "type": "login_region"}},
@@ -114,15 +105,6 @@
     },
     {"id": "friend_request_management", "requires": true},
     {"id": "friends_list_popout", "requires": true},
-    {
-      "id": "frosted_tab_fx",
-      "requires": {
-        "all_of": [
-          {"id": "blizzcon_tab", "type": "feature"},
-          {"begin": "2026-09-07T17:15:00Z", "end": "2026-09-14T15:00:00Z", "type": "server_time"}
-        ]
-      }
-    },
     {
       "disabled_tag": "game_packages_control",
       "id": "game_packages",
@@ -217,6 +199,18 @@
     {
       "id": "wowf_promo_tab",
       "requires": {"all_of": [{"begin": "2026-11-04T23:00:00Z", "end": "2026-11-11T23:00:00Z", "type": "server_time"}]}
+    },
+    {
+      "disabled_tag": "anniversary_promo_tab_disabled",
+      "id": "anniversary_promo_tab",
+      "requires": {
+        "all_of": [
+          {"begin": "2026-12-08T18:00:00Z", "end": "2027-01-06T18:00:00Z", "type": "server_time"},
+          {"exclude": "CN", "type": "login_region"},
+          {"fraction": 0.95, "type": "random_sample"}
+        ]
+      },
+      "tag": "anniversary_promo_tab_enabled"
     },
     {
       "id": "cui_sales_section",

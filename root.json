@@ -377,7 +377,7 @@
         ]
       }
     },
-    {"hash": "d248d37b03330a6c4b40efaaa02e81da", "name": "battle.net"},
+    {"hash": "f7df4241c6faafcce1879cc452e4f467", "name": "battle.net"},
     {"hash": "66fa87a135861bb6fc0cb7192523f460", "name": "btlr"},
     {
       "hash": "2b58f712d8f51324b486c75f67f44fde",
@@ -753,11 +753,6 @@
       "hash": "8f732eb479eaa7c121a7573456ec6485",
       "name": "malb_data_sharing_consent",
       "requires": {"exclude": ["CHN"], "type": "account_country"}
-    },
-    {
-      "hash": "fb423f139774901dd4cb64a69b2834d1",
-      "name": "malb_disable_mac_retail",
-      "requires": {"platform": "mac", "type": "platform"}
     },
     {
       "hash": "a75ee801f08251983f751b7a361800cd",
