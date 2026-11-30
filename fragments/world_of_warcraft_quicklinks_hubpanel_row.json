@@ -103,7 +103,7 @@
           "wowf": {
             "quick_links": [
               {
-                "action": {"cms_id": "wow-classic", "cms_type": "retail", "type": "patch_notes"},
+                "action": {"cms_id": "wow-forever", "cms_type": "retail", "type": "patch_notes"},
                 "icon": "default#QUICK_LINK_ICON_PATCH_NOTES",
                 "id": "patch_notes",
                 "label": "default#QUICK_LINK_PATCH_NOTES",

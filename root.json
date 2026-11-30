@@ -1479,7 +1479,7 @@
         ]
       }
     },
-    {"hash": "3fa25de86893eac4c712545793bf4b85", "name": "world_of_warcraft"},
+    {"hash": "9b8887a77c723d8a3e4294653986e4e9", "name": "world_of_warcraft"},
     {
       "hash": "31100b5169ffc17150911f406b82cd91",
       "name": "world_of_warcraft_alphanotdeprecatedwithnewlicense",
@@ -1528,7 +1528,7 @@
       }
     },
     {
-      "hash": "ae1fb6d2b951266458ae7cf2f4c626be",
+      "hash": "ced773598a40d4ace91a7f706d2edf52",
       "name": "world_of_warcraft_quicklinks_hubpanel_row",
       "requires": {
         "all_of": [
