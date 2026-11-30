@@ -1,0 +1,19 @@
+{
+  "fragment_id": "warcraft_iii_win10",
+  "products": [
+    {
+      "base": {
+        "install_disabled_message": "default#UNSUPPORTED_OS_DISABLED_MESSAGE",
+        "play_disabled_message": "default#UNSUPPORTED_OS_DISABLED_MESSAGE",
+        "quick_links": [{"hidden": true, "id": "editor"}],
+        "starter_items": [
+          {"hidden": true, "id": "play_now", "type": "button"},
+          {"hidden": true, "id": "gp_install", "type": "button"}
+        ]
+      },
+      "id": "W3"
+    }
+  ],
+  "strings": {},
+  "version": 30
+}

@@ -307,6 +307,16 @@
       "name": "arkansas_legacyplaypanel",
       "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
+    {
+      "hash": "22f48009e9157c38c4b348d4a818b779",
+      "name": "arkansas_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
     {"hash": "75918e8950bc5fb1814538ff767bbf73", "name": "auks"},
     {
       "hash": "09efdd127784946cfd597b2f029aecf9",
@@ -406,6 +416,16 @@
       "name": "diablo_i_legacyplaypanel",
       "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
+    {
+      "hash": "fbda6c0e6659ee91a42103d430659743",
+      "name": "diablo_i_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
     {"hash": "8522a3a08583756cdc4ab11719e27842", "name": "diablo_iii"},
     {"hash": "89dedd07d0bca57f7d63a6db8fb61223", "name": "diablo_iii_china"},
     {
@@ -417,6 +437,16 @@
       "hash": "05ab9592ccaa706f6f00028562b39a93",
       "name": "diablo_iii_china_legacyplaypanel",
       "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
+    },
+    {
+      "hash": "7151aaa70e5782f40bf8317325b999a5",
+      "name": "diablo_iii_china_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
     },
     {
       "hash": "7e0199c7e845e0ab218eb9c2da2d4b6b",
@@ -437,6 +467,16 @@
       "hash": "969b6a91f31122594e1e6f56fb338150",
       "name": "diablo_iii_noaltcontent",
       "requires": {"not": {"id": "alt_content_for_starter", "type": "feature"}}
+    },
+    {
+      "hash": "8a070b3e85ca902f14582861485d50a2",
+      "name": "diablo_iii_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
     },
     {"hash": "e4850b25e24da2dd08bc315f46d45d19", "name": "fenris"},
     {
@@ -635,6 +675,16 @@
         ]
       }
     },
+    {
+      "hash": "665a66896441d33571bc83ec285d6e82",
+      "name": "gryphon_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
     {"hash": "c7503c7f844bef1ac7faac51dd0766c9", "name": "hearthstone"},
     {
       "hash": "db0d26cbcfe11adc28d452d42972bfe3",
@@ -692,6 +742,16 @@
       "name": "heroes_noaltcontent",
       "requires": {"not": {"id": "alt_content_for_starter", "type": "feature"}}
     },
+    {
+      "hash": "db4770e6d34d15629daf8068352f2dbc",
+      "name": "heroes_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
     {"hash": "a51da3dbb12f0c45cf1d6b8ec21e8ac4", "name": "kelp"},
     {"hash": "5899059d613c3080927a8f0b9c30c329", "name": "lazarus"},
     {
@@ -741,6 +801,16 @@
       "hash": "70c6adf2590c8c32f672da3604dace75",
       "name": "libra_legacyplaypanel",
       "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
+    },
+    {
+      "hash": "682f6ca750ed26791398904748ab4019",
+      "name": "libra_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
     },
     {"hash": "79e9b4347d4bdc030c7a189f14d3de84", "name": "lyra"},
     {
@@ -1060,6 +1130,16 @@
       }
     },
     {
+      "hash": "58fd0db1decccd28055ac9f495711d0f",
+      "name": "rtro_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
+    {
       "decryption_key_id": "catalog-decryption-key-sage",
       "encrypted_hash": "1af73ab00053e2a2abc0c7ff7e518f57",
       "hash": "a67612c58f8335c59359c6fbb8a7271b",
@@ -1125,6 +1205,16 @@
       "name": "starcraft_ii_noaltcontent",
       "requires": {"not": {"id": "alt_content_for_starter", "type": "feature"}}
     },
+    {
+      "hash": "2e2c4eec9ad2e154f6ac335d134e0748",
+      "name": "starcraft_ii_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
     {"hash": "f093e1b7306ec3d7caf1e8f510677634", "name": "starcraft_remastered"},
     {
       "hash": "08d9eaac2ede7b7dc01371ac39f480e7",
@@ -1153,6 +1243,16 @@
         "all_of": [
           {"licenses": [17019], "op": "none_of", "type": "licenses"},
           {"not": {"id": "alt_content_for_starter", "type": "feature"}}
+        ]
+      }
+    },
+    {
+      "hash": "9989671c276d84fb9188a69f400aed8c",
+      "name": "starcraft_remastered_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
         ]
       }
     },
@@ -1219,6 +1319,16 @@
       "name": "warcraft_i_remastered_legacyplaypanel",
       "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
+    {
+      "hash": "4e5cc1b5bc7c7ee7d2e9a777f62a4bd5",
+      "name": "warcraft_i_remastered_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
     {"hash": "b2d613fe971fdcf3371bb9dc3cac2033", "name": "warcraft_ii"},
     {
       "hash": "63fca63a1309e7278cff5361a9c74a67",
@@ -1250,6 +1360,16 @@
       "hash": "8ef7d13db843392502e117bf3c3d45b1",
       "name": "warcraft_ii_remastered_legacyplaypanel",
       "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
+    },
+    {
+      "hash": "cb082f6fc450dbc108148db31e526076",
+      "name": "warcraft_ii_remastered_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
     },
     {"hash": "1dc10343fee123570be520806c6e7e9c", "name": "warcraft_iii"},
     {
@@ -1308,6 +1428,16 @@
         ]
       }
     },
+    {
+      "hash": "555d6fa78d0d738281c77f5145e04ed8",
+      "name": "warcraft_iii_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
     {"hash": "5c1d38200d5ffe4528f0e25ff96f163c", "name": "wlby"},
     {
       "hash": "df1ea4d6fe00d3fa47a15b0385dc4e01",
@@ -1336,6 +1466,16 @@
         "all_of": [
           {"licenses": [107572], "op": "none_of", "type": "licenses"},
           {"not": {"id": "alt_content_for_starter", "type": "feature"}}
+        ]
+      }
+    },
+    {
+      "hash": "f5b38f8f7ace2e75737c1c460bb7c346",
+      "name": "wlby_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
         ]
       }
     },

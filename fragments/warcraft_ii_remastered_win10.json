@@ -1,0 +1,15 @@
+{
+  "fragment_id": "warcraft_ii_remastered_win10",
+  "products": [
+    {
+      "base": {
+        "install_disabled_message": "default#UNSUPPORTED_OS_DISABLED_MESSAGE",
+        "play_disabled_message": "default#UNSUPPORTED_OS_DISABLED_MESSAGE",
+        "starter_items": [{"hidden": true, "id": "gp_install", "type": "button"}]
+      },
+      "id": "W2R"
+    }
+  ],
+  "strings": {},
+  "version": 30
+}

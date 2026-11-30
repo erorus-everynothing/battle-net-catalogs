@@ -1,0 +1,18 @@
+{
+  "fragment_id": "starcraft_remastered_win10",
+  "products": [
+    {
+      "base": {
+        "install_disabled_message": "default#UNSUPPORTED_OS_DISABLED_MESSAGE",
+        "play_disabled_message": "default#UNSUPPORTED_OS_DISABLED_MESSAGE",
+        "starter_items": [
+          {"hidden": true, "id": "play_now", "type": "button"},
+          {"hidden": true, "id": "gp_install", "type": "button"}
+        ]
+      },
+      "id": "S1"
+    }
+  ],
+  "strings": {},
+  "version": 30
+}

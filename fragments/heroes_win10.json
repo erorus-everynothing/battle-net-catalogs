@@ -1,0 +1,18 @@
+{
+  "fragment_id": "heroes_win10",
+  "products": [
+    {
+      "base": {
+        "install_disabled_message": "default#UNSUPPORTED_OS_DISABLED_MESSAGE",
+        "play_disabled_message": "default#UNSUPPORTED_OS_DISABLED_MESSAGE",
+        "starter_items": [
+          {"hidden": true, "id": "play_for_free", "type": "button"},
+          {"hidden": true, "id": "gp_install", "type": "button"}
+        ]
+      },
+      "id": "Hero"
+    }
+  ],
+  "strings": {},
+  "version": 30
+}
