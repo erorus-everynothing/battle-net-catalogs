@@ -2872,7 +2872,7 @@
     "tact": "wow_classic_beta",
     "agent": "wow_classic_beta",
     "base": "World of Warcraft",
-    "type": "WoW: Forever - Beta",
+    "type": "PTR (WoW: Forever)",
     "logo": "resources/wow/logo_wow_forever_enUS.png",
     "background": "resources/wow/background_wow_forever_new_panel.png"
   },
