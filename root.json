@@ -1329,6 +1329,16 @@
         ]
       }
     },
+    {
+      "hash": "0eb416283128494b0283eb5757599ae9",
+      "name": "warcraft_i_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
     {"hash": "b2d613fe971fdcf3371bb9dc3cac2033", "name": "warcraft_ii"},
     {
       "hash": "63fca63a1309e7278cff5361a9c74a67",
@@ -1364,6 +1374,16 @@
     {
       "hash": "cb082f6fc450dbc108148db31e526076",
       "name": "warcraft_ii_remastered_win10",
+      "requires": {
+        "all_of": [
+          {"platform": "win", "type": "platform"},
+          {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
+    {
+      "hash": "85f342f020acaf0a970c825f074625d6",
+      "name": "warcraft_ii_win10",
       "requires": {
         "all_of": [
           {"platform": "win", "type": "platform"},
