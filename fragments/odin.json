@@ -260,7 +260,7 @@
         "starter_mode_when_offline": true,
         "supported_platforms": ["win"],
         "supports_starter_mode": true,
-        "tab_order": 30,
+        "tab_order": 31,
         "title_id": 1329875278,
         "track_exit_code": true,
         "types": {

@@ -166,7 +166,7 @@
         "starter_mode_when_offline": true,
         "supported_platforms": ["win"],
         "supported_regions": ["US", "EU", "KR"],
-        "tab_order": 27,
+        "tab_order": 28,
         "title_id": 1514493267,
         "types": {
           "alpha": {

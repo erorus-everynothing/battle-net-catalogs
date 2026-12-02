@@ -85,6 +85,7 @@
         "install_background": "arkansas#ARK_INSTALL_BACKGROUND",
         "key_art": "arkansas#ARK_KEY_ART",
         "logo": "arkansas#ARK_LOGO",
+        "milestone": {"state": "new"},
         "name": "arkansas#ARK_NAME",
         "post_launch_actions": ["game_session_monitor"],
         "program_id": "ARK",
@@ -170,7 +171,7 @@
         "supported_regions": ["GLOBAL"],
         "supports_language_selection": false,
         "supports_starter_mode": false,
-        "tab_order": 20,
+        "tab_order": 9,
         "title_id": 4280907,
         "types": {
           "artbook": {

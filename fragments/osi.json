@@ -181,7 +181,7 @@
         "supported_platforms": ["win"],
         "supported_regions": ["US", "EU", "KR", "CN"],
         "supports_starter_mode": true,
-        "tab_order": 12,
+        "tab_order": 14,
         "title_id": 5198665,
         "types": {
           "beta": {

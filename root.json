@@ -177,7 +177,7 @@
   },
   "fragment_id": "default",
   "fragments": [
-    {"hash": "c5fa0f6721b1044626f344eba669b462", "name": "anbs"},
+    {"hash": "3939b61c899170316d318390eecd87de", "name": "anbs"},
     {
       "hash": "70070f0c3c7dc34de83a7788a10c2a56",
       "name": "anbs_cndefault",
@@ -225,7 +225,7 @@
         ]
       }
     },
-    {"hash": "da808f893d04760be58f4444a8e9c092", "name": "aqua"},
+    {"hash": "1ee2a267aa55b6226806a1391eacd3ba", "name": "aqua"},
     {
       "hash": "e5e55e047a5e349a67c49d346cc62300",
       "name": "aqua_data_sharing_consent_kr",
@@ -258,7 +258,7 @@
         ]
       }
     },
-    {"hash": "32ba516157fd97aebc4d9356b3a2040b", "name": "aris"},
+    {"hash": "19aa5025c792154955d8b581ece57429", "name": "aris"},
     {
       "hash": "c386d78e536558bf843f25f6360090dd",
       "name": "aris_clientversionplaydisabled",
@@ -286,7 +286,7 @@
         ]
       }
     },
-    {"hash": "2f336e78353afdf16513b21aed9d7b0b", "name": "arkansas"},
+    {"hash": "e176997ee09c40062c78279a89465e93", "name": "arkansas"},
     {
       "hash": "2b2b3c90e7114fcf03b63616fd2dfe73",
       "name": "arkansas_gamepass",
@@ -388,7 +388,7 @@
       }
     },
     {"hash": "f7df4241c6faafcce1879cc452e4f467", "name": "battle.net"},
-    {"hash": "66fa87a135861bb6fc0cb7192523f460", "name": "btlr"},
+    {"hash": "4c6757b7f1f8ba8ed6ecb324e5189a88", "name": "btlr"},
     {
       "hash": "2b58f712d8f51324b486c75f67f44fde",
       "name": "btlr_win10",
@@ -400,7 +400,7 @@
       }
     },
     {"hash": "f8dc12685fe55de340b8c36c6b5914da", "name": "corn"},
-    {"hash": "2837e1253e50ecdc71a96e479b3620b7", "name": "diablo_i"},
+    {"hash": "07e9f90d6ee63254de0fc57f8bcc297c", "name": "diablo_i"},
     {
       "hash": "308ff3b6c45774ad1f60b1abdac5470b",
       "name": "diablo_i_gamepass",
@@ -426,7 +426,7 @@
         ]
       }
     },
-    {"hash": "8522a3a08583756cdc4ab11719e27842", "name": "diablo_iii"},
+    {"hash": "2126236c8abfc2f398041cd079bbcd6d", "name": "diablo_iii"},
     {"hash": "89dedd07d0bca57f7d63a6db8fb61223", "name": "diablo_iii_china"},
     {
       "hash": "b0870ae59c487f8b4bfc8fb088a77474",
@@ -597,7 +597,7 @@
         ]
       }
     },
-    {"hash": "a6f0295b649272b8f3bc8ea874a9da0c", "name": "fore"},
+    {"hash": "40e17ec540c6bbdbce6c7a29be7b6938", "name": "fore"},
     {
       "hash": "2c43b9467a053b73d37e612239642370",
       "name": "fore_cn_deprecation_override",
@@ -654,7 +654,7 @@
       "name": "gdt_tact_branch_country_override",
       "requires": {"include": ["KOR"], "type": "account_country"}
     },
-    {"hash": "f08cc84c782ae5045ef1cd00a91e3120", "name": "gryphon"},
+    {"hash": "328b6228ff7e99177cefdb021ede225a", "name": "gryphon"},
     {
       "hash": "61373b80b66a99cd4fdabd390e6638bc",
       "name": "gryphon_disable",
@@ -685,7 +685,7 @@
         ]
       }
     },
-    {"hash": "c7503c7f844bef1ac7faac51dd0766c9", "name": "hearthstone"},
+    {"hash": "0d643bd1d28a7b72504b457d74351dee", "name": "hearthstone"},
     {
       "hash": "db0d26cbcfe11adc28d452d42972bfe3",
       "name": "hearthstone_cn_region",
@@ -721,7 +721,7 @@
         ]
       }
     },
-    {"hash": "f431db117e84bfd519fc7f23d40d4e36", "name": "heroes"},
+    {"hash": "61b9d21d97b4feb8b1732c9591b51e46", "name": "heroes"},
     {
       "hash": "6710d95df3d923e777df8f4cd966976b",
       "name": "heroes_gamepass",
@@ -753,7 +753,7 @@
       }
     },
     {"hash": "a51da3dbb12f0c45cf1d6b8ec21e8ac4", "name": "kelp"},
-    {"hash": "5899059d613c3080927a8f0b9c30c329", "name": "lazarus"},
+    {"hash": "470673350a60a9d77e3377526f517724", "name": "lazarus"},
     {
       "hash": "35e819abf118840a4062ca2970e30349",
       "name": "lazarus_legacyplaypanel",
@@ -779,7 +779,7 @@
         ]
       }
     },
-    {"hash": "384471bfe0be7e16f38ed61c0ec4def0", "name": "libra"},
+    {"hash": "2681abb2f64c4b83fc9200726245639c", "name": "libra"},
     {
       "hash": "f6836b3d9d7c86dcfa6de06eba859d87",
       "name": "libra_gamepass",
@@ -812,7 +812,7 @@
         ]
       }
     },
-    {"hash": "79e9b4347d4bdc030c7a189f14d3de84", "name": "lyra"},
+    {"hash": "c53f929c71027cd7ed2ba50df3030e78", "name": "lyra"},
     {
       "hash": "c6d9572da345a9beebc3f8fe8222f79c",
       "name": "lyra_data_sharing_consent",
@@ -855,7 +855,7 @@
       "hash": "f85eff23e38cacb87a72f35208908cf4",
       "name": "moon"
     },
-    {"hash": "bf670a0715f3bda36a40e4ccd9dca311", "name": "nina"},
+    {"hash": "abe2c8b6da59bb9b370a5ba6ea978cb8", "name": "nina"},
     {
       "hash": "df740953f4a68b27fae8fccf2ac50ada",
       "name": "nina_data_sharing_consent_kr",
@@ -886,7 +886,7 @@
         ]
       }
     },
-    {"hash": "4051d0c5dc3d21474e138258bbe33b62", "name": "odin"},
+    {"hash": "51905ddc664039017b25306dec0da4ee", "name": "odin"},
     {
       "hash": "7995ac08f0eb5ccc8a454d7b41546f24",
       "name": "odin_cn_deprecation_override",
@@ -927,7 +927,7 @@
         ]
       }
     },
-    {"hash": "6c170bfc4d65e7c7936f34311f0a492c", "name": "osi"},
+    {"hash": "e001af97bce1fd3ffc5e620af591c282", "name": "osi"},
     {
       "hash": "6e6d9113ab81c0ded6a679f4e4ff2446",
       "name": "osi_cn",
@@ -1071,7 +1071,7 @@
       }
     },
     {"hash": "a8268306599d54609e716f14068c6db6", "name": "phobos"},
-    {"hash": "bd520d3558301e5e46bcc40ffc65d2ee", "name": "pinta"},
+    {"hash": "449c3cf5d4b6aa848c60621eb54549f5", "name": "pinta"},
     {
       "hash": "efc8ecf76fd94055ff4d8e25fe6e8681",
       "name": "pinta_data_sharing_consent_kr",
@@ -1103,7 +1103,7 @@
       "hash": "92388e7b4e0cff96813d7c218ecb79c8",
       "name": "rose"
     },
-    {"hash": "5b0829fdce7d0e1e02bec5a49d4d7de0", "name": "rtro"},
+    {"hash": "b46b968f595d81789546290287bebdbd", "name": "rtro"},
     {
       "hash": "7211b629403c787e60e82dc11e430405",
       "name": "rtro_gamepass",
@@ -1145,7 +1145,7 @@
       "hash": "a67612c58f8335c59359c6fbb8a7271b",
       "name": "sage"
     },
-    {"hash": "8d10685696611793996c59a45fd2bd56", "name": "scorpio"},
+    {"hash": "1963bc0a5ddad70b40a09d9c951dfa7a", "name": "scorpio"},
     {
       "hash": "e9a5f7614e0d947b34ef99701e89921f",
       "name": "scorpio_gamepass",
@@ -1174,7 +1174,7 @@
       }
     },
     {"hash": "00e1e21fc3f225dc2ae868719bc63f37", "name": "spot"},
-    {"hash": "c7f4198b24adf3aef93f03edc2f03321", "name": "starcraft_ii"},
+    {"hash": "8036c97f310ab5975473cfeeb4f1d75b", "name": "starcraft_ii"},
     {
       "hash": "a9380a1aba355557a5035be1b7fbc434",
       "name": "starcraft_ii_cnmacdisabled",
@@ -1215,7 +1215,7 @@
         ]
       }
     },
-    {"hash": "f093e1b7306ec3d7caf1e8f510677634", "name": "starcraft_remastered"},
+    {"hash": "735e91fcf269e8442ad970dbe3b4b654", "name": "starcraft_remastered"},
     {
       "hash": "08d9eaac2ede7b7dc01371ac39f480e7",
       "name": "starcraft_remastered_gamepass",
@@ -1256,7 +1256,7 @@
         ]
       }
     },
-    {"hash": "7d2b11eff2d9439e5d832536435af74c", "name": "viper"},
+    {"hash": "afe2035a2970f6942412e5869b2161ad", "name": "viper"},
     {
       "hash": "df107128d317ed546ce3ec8a08d0f5c6",
       "name": "viper_data_sharing_consent_kr",
@@ -1287,7 +1287,7 @@
         ]
       }
     },
-    {"hash": "2183b54f9d61cf47aee9ba20b9759fe8", "name": "warcraft_i"},
+    {"hash": "e82e31ac7586fde25812dc09793fa87e", "name": "warcraft_i"},
     {
       "hash": "61c5110ac52da677d2311309e7b786a9",
       "name": "warcraft_i_hide_battle_chest",
@@ -1298,7 +1298,7 @@
       "name": "warcraft_i_legacyplaypanel",
       "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
-    {"hash": "c82e696ddc77134ca26c641e8437a4ed", "name": "warcraft_i_remastered"},
+    {"hash": "590f41205c6331165bbef43207c602d2", "name": "warcraft_i_remastered"},
     {
       "hash": "40be400890cb463fde86f41ef88cd586",
       "name": "warcraft_i_remastered_gamepass",
@@ -1339,7 +1339,7 @@
         ]
       }
     },
-    {"hash": "b2d613fe971fdcf3371bb9dc3cac2033", "name": "warcraft_ii"},
+    {"hash": "a455ed88b7a8f1ab5ca43af51d113772", "name": "warcraft_ii"},
     {
       "hash": "63fca63a1309e7278cff5361a9c74a67",
       "name": "warcraft_ii_hide_battle_chest",
@@ -1350,7 +1350,7 @@
       "name": "warcraft_ii_legacyplaypanel",
       "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
-    {"hash": "a957201520fbb3010d0ff187f7f06a60", "name": "warcraft_ii_remastered"},
+    {"hash": "c9bdd0b7119a67ec537343fe5da0aaff", "name": "warcraft_ii_remastered"},
     {
       "hash": "611bb44bedf7dd38a7e8d2da02fa965c",
       "name": "warcraft_ii_remastered_gamepass",
@@ -1458,7 +1458,7 @@
         ]
       }
     },
-    {"hash": "5c1d38200d5ffe4528f0e25ff96f163c", "name": "wlby"},
+    {"hash": "966a1f62b9cf69999a04cdc3d0000058", "name": "wlby"},
     {
       "hash": "df1ea4d6fe00d3fa47a15b0385dc4e01",
       "name": "wlby_cn_deprecation_override",
@@ -1613,7 +1613,7 @@
         ]
       }
     },
-    {"hash": "79339a5fc048b620a36cc9233de2cc03", "name": "zeus"},
+    {"hash": "9afdd7c57699151991fee01337003293", "name": "zeus"},
     {
       "hash": "7be226bee401803bca6197d6be3c2634",
       "name": "zeus_cn_deprecation_override",

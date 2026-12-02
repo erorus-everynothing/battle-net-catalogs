@@ -141,7 +141,7 @@
         "supported_platforms": ["win"],
         "supported_regions": ["US", "EU", "KR"],
         "supports_starter_mode": true,
-        "tab_order": 29,
+        "tab_order": 30,
         "title_id": 1279351378,
         "types": {
           "lazarus_dev": {
