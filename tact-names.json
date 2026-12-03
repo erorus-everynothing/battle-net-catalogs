@@ -3192,7 +3192,7 @@
     "tact": "wowxptr",
     "agent": "wow_ptr_x",
     "base": "World of Warcraft",
-    "type": "PTR (Midnight 12.1.5)",
+    "type": "PTR (Midnight 12.2.0)",
     "logo": "resources/wow/logo_midnight_enUS.png",
     "background": "resources/wow/background_midnight_new_panel.webp"
   },

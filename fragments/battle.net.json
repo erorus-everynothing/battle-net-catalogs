@@ -214,12 +214,22 @@
     },
     {
       "id": "cui_sales_section",
-      "requires": {"begin": "2026-08-11T17:00:00Z", "end": "2026-08-25T18:00:00Z", "type": "server_time"}
+      "requires": {"begin": "2026-12-04T18:00:00Z", "end": "2026-12-08T18:00:00Z", "type": "server_time"}
     },
     {
       "id": "homepage_carousel_16_9",
       "requires": {"begin": "2026-08-19T17:00:00Z", "end": "2026-09-04T17:00:00Z", "type": "server_time"},
       "splits": [{"distribution": ["control", "variant"], "requires": {"exclude": "CN", "type": "login_region"}}]
+    },
+    {
+      "id": "maxs_vault_2026",
+      "requires": {"begin": "2026-12-04T18:00:00Z", "end": "2026-12-08T18:00:00Z", "type": "server_time"},
+      "splits": [
+        {
+          "distribution": ["control", "variant1", "variant2"],
+          "requires": {"all_of": [{"exclude": "CN", "type": "login_region"}, {"exclude": "KR", "type": "login_region"}]}
+        }
+      ]
     },
     {"id": "external_license_game_pass_pc", "requires": {"licenses": [959845], "type": "licenses"}},
     {"id": "external_license_game_pass_ultimate", "requires": {"licenses": [1043666], "type": "licenses"}},
