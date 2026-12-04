@@ -214,7 +214,7 @@
     },
     {
       "id": "cui_sales_section",
-      "requires": {"begin": "2026-12-04T18:00:00Z", "end": "2026-12-08T18:00:00Z", "type": "server_time"}
+      "requires": {"begin": "2026-12-04T18:00:00Z", "end": "2026-12-08T19:00:00Z", "type": "server_time"}
     },
     {
       "id": "homepage_carousel_16_9",
@@ -223,7 +223,7 @@
     },
     {
       "id": "maxs_vault_2026",
-      "requires": {"begin": "2026-12-04T18:00:00Z", "end": "2026-12-08T18:00:00Z", "type": "server_time"},
+      "requires": {"begin": "2026-12-04T18:00:00Z", "end": "2026-12-08T19:00:00Z", "type": "server_time"},
       "splits": [
         {
           "distribution": ["control", "variant1", "variant2"],
