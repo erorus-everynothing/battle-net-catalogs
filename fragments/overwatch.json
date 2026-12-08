@@ -3,7 +3,7 @@
   "files": {
     "default": {
       "overwatch#OVERWATCH_BACKGROUND": {
-        "hash": "eff7bc6c137ac8823884abf88e5d5f72",
+        "hash": "59ad8e6476e86f8c011ea8e145517371",
         "name": "resources/overwatch/background_ow_beta.png"
       },
       "overwatch#OVERWATCH_ICON_MASSIVE": {
@@ -27,11 +27,11 @@
         "name": "resources/overwatch/icon_game_ow_tiny.png"
       },
       "overwatch#OVERWATCH_INSTALL_BACKGROUND": {
-        "hash": "546983ee7cfb016370a5431a98bfad09",
+        "hash": "62e20e60d483009a925297f49c970640",
         "name": "resources/overwatch/install_background_ow_enUS.png"
       },
       "overwatch#OVERWATCH_KEY_ART": {
-        "hash": "3de42dc60c8d033e879e348c6ee39910",
+        "hash": "5d23656f798cf35259d2f4f07a209e7c",
         "name": "resources/overwatch/key_art_ow_enUS.png"
       },
       "overwatch#OVERWATCH_LOGO": {
@@ -41,11 +41,11 @@
     },
     "zhCN": {
       "overwatch#OVERWATCH_INSTALL_BACKGROUND": {
-        "hash": "69b80a0d3c5192fe33876375691ce830",
+        "hash": "2588f672af8abfbc9b957d66d65faffc",
         "name": "resources/overwatch/install_background_ow_zhCN.png"
       },
       "overwatch#OVERWATCH_KEY_ART": {
-        "hash": "85046432f523a4b062ed6df5c6c57fd8",
+        "hash": "4bc436478f75c0cdc37cc4de0d66c706",
         "name": "resources/overwatch/key_art_ow_zhCN.png"
       },
       "overwatch#OVERWATCH_LOGO": {
@@ -55,11 +55,11 @@
     },
     "zhTW": {
       "overwatch#OVERWATCH_INSTALL_BACKGROUND": {
-        "hash": "8e01bb112e4389386d09f0cc667bd958",
+        "hash": "d872be9315aba164542aaef22ce52a4f",
         "name": "resources/overwatch/install_background_ow_zhTW.png"
       },
       "overwatch#OVERWATCH_KEY_ART": {
-        "hash": "1180ffd78c4382c4a0ffdb24ebe6f4ed",
+        "hash": "d9ba7772eca16c5d98d3fe353d00e2c7",
         "name": "resources/overwatch/key_art_ow_zhTW.png"
       },
       "overwatch#OVERWATCH_LOGO": {
