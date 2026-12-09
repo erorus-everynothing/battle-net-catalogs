@@ -194,11 +194,6 @@
       "requires": {"platform": "mac", "type": "platform"}
     },
     {
-      "hash": "52353640125423ab71ef11d51f2c3e75",
-      "name": "anbs_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "04faa8b9cc261afab68d04dd822e8cf9",
       "name": "anbs_limitedinfo",
       "requires": {
@@ -244,11 +239,6 @@
       "requires": {"licenses": [1057937], "type": "licenses"}
     },
     {
-      "hash": "dcf22f7685912ba5091089feaa346b18",
-      "name": "aqua_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "336f710d1df12600768f22f0c5a34e28",
       "name": "aqua_win10",
       "requires": {
@@ -260,21 +250,11 @@
     },
     {"hash": "19aa5025c792154955d8b581ece57429", "name": "aris"},
     {
-      "hash": "c386d78e536558bf843f25f6360090dd",
-      "name": "aris_clientversionplaydisabled",
-      "requires": {"not": {"type": "client_version", "version": "2.41.0"}}
-    },
-    {
       "hash": "f9401396421163dde8b13351983e3234",
       "name": "aris_gamepass",
       "requires": {
         "all_of": [{"licenses": [959845], "type": "licenses"}, {"none_of": [{"include": "CN", "type": "login_region"}]}]
       }
-    },
-    {
-      "hash": "29cdea0a4bb96d6440e55ab86d1fc35f",
-      "name": "aris_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "bfeb5ba638dee7b5f4fb3319b1f47303",
@@ -303,11 +283,6 @@
       "requires": {"licenses": [1105062], "type": "licenses"}
     },
     {
-      "hash": "2deb7d754fb4ca57655ffa12399b7638",
-      "name": "arkansas_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "22f48009e9157c38c4b348d4a818b779",
       "name": "arkansas_win10",
       "requires": {
@@ -317,7 +292,7 @@
         ]
       }
     },
-    {"hash": "75918e8950bc5fb1814538ff767bbf73", "name": "auks"},
+    {"hash": "ce7401b257a754871b1bd4172a23f793", "name": "auks"},
     {
       "hash": "09efdd127784946cfd597b2f029aecf9",
       "name": "auks_alphadeprecationoverride",
@@ -353,11 +328,6 @@
       "requires": {"platform": "mac", "type": "platform"}
     },
     {
-      "hash": "ca263605b0011013fefee0421cb6aba1",
-      "name": "auks_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "0725ddedf48ebf6aa45065f59e80b04e",
       "name": "auks_live_alpha_deprecationoverride",
       "requires": {"licenses": [1208677], "type": "licenses"}
@@ -387,7 +357,7 @@
         ]
       }
     },
-    {"hash": "e81b876ea33a29f341b4a492ed1a661b", "name": "battle.net"},
+    {"hash": "d4d1099749ff9663a5ba8fddf862b0c1", "name": "battle.net"},
     {"hash": "4c6757b7f1f8ba8ed6ecb324e5189a88", "name": "btlr"},
     {
       "hash": "2b58f712d8f51324b486c75f67f44fde",
@@ -412,11 +382,6 @@
       }
     },
     {
-      "hash": "a7ce1d5bbe6f4fa22405493eeab2651f",
-      "name": "diablo_i_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "fbda6c0e6659ee91a42103d430659743",
       "name": "diablo_i_win10",
       "requires": {
@@ -432,11 +397,6 @@
       "hash": "b0870ae59c487f8b4bfc8fb088a77474",
       "name": "diablo_iii_china_devearlyacces",
       "requires": {"licenses": [1080046], "type": "licenses"}
-    },
-    {
-      "hash": "05ab9592ccaa706f6f00028562b39a93",
-      "name": "diablo_iii_china_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "7151aaa70e5782f40bf8317325b999a5",
@@ -459,11 +419,6 @@
       }
     },
     {
-      "hash": "5e9e62cbea9617bd2029a5b9beaa4564",
-      "name": "diablo_iii_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "969b6a91f31122594e1e6f56fb338150",
       "name": "diablo_iii_noaltcontent",
       "requires": {"not": {"id": "alt_content_for_starter", "type": "feature"}}
@@ -480,7 +435,7 @@
     },
     {"hash": "e4850b25e24da2dd08bc315f46d45d19", "name": "fenris"},
     {
-      "hash": "3ed05437ccadb72861126784d77b22b1",
+      "hash": "c68f4dc71adbe25a3c87f65ba08bd542",
       "name": "fenris_cn",
       "requires": {"include": "CN", "type": "login_region"}
     },
@@ -537,34 +492,9 @@
       }
     },
     {
-      "hash": "f1a18cf6157d0f5fb0b03c1f6547be87",
-      "name": "fenris_legacyplaypanel",
-      "requires": {
-        "all_of": [
-          {"not": {"include": "CN", "type": "login_region"}},
-          {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-        ]
-      }
-    },
-    {
-      "hash": "2222979019f4897e57fe327dada57a0c",
-      "name": "fenris_legacyplaypanelcn",
-      "requires": {
-        "all_of": [
-          {"include": "CN", "type": "login_region"},
-          {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-        ]
-      }
-    },
-    {
-      "hash": "38157ccdf550cccfc8cf9b45a939505b",
+      "hash": "1a4c83284b13084bc68665185567a294",
       "name": "fenris_newplaypanelcn",
-      "requires": {
-        "all_of": [
-          {"include": "CN", "type": "login_region"},
-          {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}
-        ]
-      }
+      "requires": {"include": "CN", "type": "login_region"}
     },
     {
       "hash": "9c8f090fa4e1d59793ecd4b6a68bf1d3",
@@ -607,11 +537,6 @@
       "hash": "9c49eb7012891dd48354060f744234a1",
       "name": "fore_data_sharing_consent_kr",
       "requires": {"include": ["KOR"], "type": "account_country"}
-    },
-    {
-      "hash": "a3400df99e91d52b03830b5a13cefc70",
-      "name": "fore_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "28cb3c16a8f665ea358b744c0f54ef3e",
@@ -661,11 +586,6 @@
       "requires": {"include": ["RU", "BY"], "type": "geoip_country"}
     },
     {
-      "hash": "965229f592052f7af25918fa1d797d63",
-      "name": "gryphon_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "918f62d60c2f07b31dd39fcc465571b8",
       "name": "gryphon_limitedinfo",
       "requires": {
@@ -690,11 +610,6 @@
       "hash": "db0d26cbcfe11adc28d452d42972bfe3",
       "name": "hearthstone_cn_region",
       "requires": {"include": "CN", "type": "login_region"}
-    },
-    {
-      "hash": "7d095e029ddb8934470b0384c5e9a8bb",
-      "name": "hearthstone_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "ffb7805ec3be31b627c473500cb776cd",
@@ -733,11 +648,6 @@
       }
     },
     {
-      "hash": "5dfa5788a500d8d1f3c9bba98cfd57b9",
-      "name": "heroes_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "51a9d71ff7ef7076bca082d6b4252924",
       "name": "heroes_noaltcontent",
       "requires": {"not": {"id": "alt_content_for_starter", "type": "feature"}}
@@ -754,11 +664,6 @@
     },
     {"hash": "a51da3dbb12f0c45cf1d6b8ec21e8ac4", "name": "kelp"},
     {"hash": "470673350a60a9d77e3377526f517724", "name": "lazarus"},
-    {
-      "hash": "35e819abf118840a4062ca2970e30349",
-      "name": "lazarus_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
     {
       "hash": "dfdd59d6209235065d9009d0b9fca51c",
       "name": "lazarus_noaltcontent",
@@ -796,11 +701,6 @@
           {"none_of": [{"include": "CN", "type": "login_region"}]}
         ]
       }
-    },
-    {
-      "hash": "70c6adf2590c8c32f672da3604dace75",
-      "name": "libra_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "682f6ca750ed26791398904748ab4019",
@@ -867,11 +767,6 @@
       "requires": {"platform": "mac", "type": "platform"}
     },
     {
-      "hash": "c676fbff212d777c51e8b2596a6fdfd1",
-      "name": "nina_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "eaa9197d5dc7d6d8e7216ee8e63ee19a",
       "name": "nina_removemwiibuylink",
       "requires": {"licenses": [92204], "type": "licenses"}
@@ -901,11 +796,6 @@
       "hash": "71bdfdcd28c5499657f72b93ab16e3f2",
       "name": "odin_deprecate_event",
       "requires": {"licenses": [42676, 184706], "op": "none_of", "type": "licenses"}
-    },
-    {
-      "hash": "df1f20ca08155d96ebe25ae5e4baf70f",
-      "name": "odin_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "7d464cbd28b43fce67acd33abce93f61",
@@ -949,11 +839,6 @@
           {"none_of": [{"include": "CN", "type": "login_region"}]}
         ]
       }
-    },
-    {
-      "hash": "a8687e30038516073e6531ecf7746eda",
-      "name": "osi_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "7db148d0a983a0c27d9695eb1a30e11f",
@@ -1026,11 +911,6 @@
       }
     },
     {
-      "hash": "63cfcd933fd9ab73c367f001a22032d9",
-      "name": "overwatch_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "8e7ad6a0ee9b6f268510d79f613af6fa",
       "name": "overwatch_limited_access",
       "requires": {"licenses": [461390, 461389], "type": "licenses"}
@@ -1083,11 +963,6 @@
       "requires": {"platform": "mac", "type": "platform"}
     },
     {
-      "hash": "57436c1f502ec9f995328c9101f395b0",
-      "name": "pinta_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "95e84edf8861255e38b656667881bc82",
       "name": "pinta_win10",
       "requires": {
@@ -1113,11 +988,6 @@
           {"none_of": [{"include": "CN", "type": "login_region"}]}
         ]
       }
-    },
-    {
-      "hash": "35b1f79591cbfdba203615b3a811f5e7",
-      "name": "rtro_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "f06e7b9c70089a9a82fc23217d44ed85",
@@ -1152,11 +1022,6 @@
       "requires": {
         "all_of": [{"licenses": [959845], "type": "licenses"}, {"none_of": [{"include": "CN", "type": "login_region"}]}]
       }
-    },
-    {
-      "hash": "a00d11e935b2de9f10e5c4c2fb3c8f96",
-      "name": "scorpio_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "f115ffe57b18f508568f8cd0da71cdf9",
@@ -1196,11 +1061,6 @@
       }
     },
     {
-      "hash": "c61a3d291046a4105daa6c2ad719231d",
-      "name": "starcraft_ii_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "bee55241e26cde18d9ddc79884211f5f",
       "name": "starcraft_ii_noaltcontent",
       "requires": {"not": {"id": "alt_content_for_starter", "type": "feature"}}
@@ -1232,11 +1092,6 @@
       "requires": {"include": "TWN", "type": "account_country"}
     },
     {
-      "hash": "ccf175df3e85e6b9bf56fa6e1672d264",
-      "name": "starcraft_remastered_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "eb5e2190e76c271c272abe9dc81af23e",
       "name": "starcraft_remastered_noaltcontent",
       "requires": {
@@ -1261,11 +1116,6 @@
       "hash": "df107128d317ed546ce3ec8a08d0f5c6",
       "name": "viper_data_sharing_consent_kr",
       "requires": {"include": ["KOR"], "type": "account_country"}
-    },
-    {
-      "hash": "4b820a3f68ea4a47f7e1ae734237d290",
-      "name": "viper_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "8308dac55a91669533eea74c4a04f121",
@@ -1293,11 +1143,6 @@
       "name": "warcraft_i_hide_battle_chest",
       "requires": {"licenses": [34998, 931927, 931928, 1042650, 1042668], "op": "all_of", "type": "licenses"}
     },
-    {
-      "hash": "624afcd90881fa19b81edec54fee78dd",
-      "name": "warcraft_i_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
     {"hash": "590f41205c6331165bbef43207c602d2", "name": "warcraft_i_remastered"},
     {
       "hash": "40be400890cb463fde86f41ef88cd586",
@@ -1313,11 +1158,6 @@
       "hash": "61ffc10dc689233f25990b6e65f39e2f",
       "name": "warcraft_i_remastered_hide_battle_chest",
       "requires": {"licenses": [34998, 931927, 931928, 1042650, 1042668], "op": "all_of", "type": "licenses"}
-    },
-    {
-      "hash": "6fc84efd87e140fd81ec65ffc25316e1",
-      "name": "warcraft_i_remastered_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "4e5cc1b5bc7c7ee7d2e9a777f62a4bd5",
@@ -1345,11 +1185,6 @@
       "name": "warcraft_ii_hide_battle_chest",
       "requires": {"licenses": [34998, 931927, 931928, 1042650, 1042668], "op": "all_of", "type": "licenses"}
     },
-    {
-      "hash": "fe818625e76389e1d4d981a569a05bee",
-      "name": "warcraft_ii_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
     {"hash": "c9bdd0b7119a67ec537343fe5da0aaff", "name": "warcraft_ii_remastered"},
     {
       "hash": "611bb44bedf7dd38a7e8d2da02fa965c",
@@ -1365,11 +1200,6 @@
       "hash": "fa6dcd5c5a6777096079d36e9cc74244",
       "name": "warcraft_ii_remastered_hide_battle_chest",
       "requires": {"licenses": [34998, 931927, 931928, 1042650, 1042668], "op": "all_of", "type": "licenses"}
-    },
-    {
-      "hash": "8ef7d13db843392502e117bf3c3d45b1",
-      "name": "warcraft_ii_remastered_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "cb082f6fc450dbc108148db31e526076",
@@ -1423,11 +1253,6 @@
       "requires": {"include": "TWN", "type": "account_country"}
     },
     {
-      "hash": "42dd7a259a8c902ca8c537000426fb5d",
-      "name": "warcraft_iii_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "33cf944c86caebb83004058fa66dcb2b",
       "name": "warcraft_iii_noaltcontent",
       "requires": {
@@ -1473,11 +1298,6 @@
           {"none_of": [{"include": "CN", "type": "login_region"}]}
         ]
       }
-    },
-    {
-      "hash": "21750246ac430095de3ef223718d8bbf",
-      "name": "wlby_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
     },
     {
       "hash": "16f93fe9fcca2a278ad50e4613330ef2",
@@ -1663,11 +1483,6 @@
       "requires": {"include": ["KOR"], "type": "account_country"}
     },
     {
-      "hash": "36482bb34839d430a3e2960168cc7236",
-      "name": "zeus_legacyplaypanel",
-      "requires": {"not": {"op": "greater_equal", "type": "client_version", "version": "2.52.0"}}
-    },
-    {
       "hash": "8a86656ba7df9cdd6c73dbfb874afe73",
       "name": "zeus_noaltcontent",
       "requires": {
@@ -1758,7 +1573,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "Scann den QR-Code mit deinem Mobilgerät, um das Spiel herunterzuladen.",
       "default#PLAY_DISABLED_MESSAGE": "Dieses Spiel kann noch nicht gespielt werden.",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "Zum Spielen ist ein Kauf notwendig.",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Benötigtes Update für Battle.net",
       "default#QUICK_LINK_AVAILABLE_BETA": "Beta verfügbar",
       "default#QUICK_LINK_DIGITAL_BONUSES": "Digitale Boni",
       "default#QUICK_LINK_FAVORITE": "Zu Favoriten hinzufügen",
@@ -1882,7 +1696,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "Scan the QR code with your mobile device to download the game.",
       "default#PLAY_DISABLED_MESSAGE": "This game cannot be played yet.",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "Purchase required to play this game.",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Battle.net Required Update",
       "default#QUICK_LINK_AVAILABLE_BETA": "Beta Available",
       "default#QUICK_LINK_BLIZZARD_SUPPORT": "Blizzard Support",
       "default#QUICK_LINK_DIGITAL_BONUSES": "Digital Bonuses",
@@ -1919,6 +1732,7 @@
       "default#TYPES_EMPTY_NAME": "",
       "default#TYPES_EVENT_1_NAME": "Event 1",
       "default#TYPES_EVENT_2_NAME": "Event 2",
+      "default#TYPES_EVENT_3_NAME": "Event 3",
       "default#TYPES_EVENT_NAME": "Event",
       "default#TYPES_LOCALIZATION_1_NAME": "Localization 1",
       "default#TYPES_LOCALIZATION_2_NAME": "Localization 2",
@@ -2029,7 +1843,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "Escanea el código QR con el móvil para descargar el juego.",
       "default#PLAY_DISABLED_MESSAGE": "Aún no se puede jugar a este juego.",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "Hay que comprar para jugar a este juego.",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Actualización necesaria de Battle.net",
       "default#QUICK_LINK_AVAILABLE_BETA": "Beta disponible",
       "default#QUICK_LINK_DIGITAL_BONUSES": "Bonificaciones digitales",
       "default#QUICK_LINK_FAVORITE": "Añadir a favoritos",
@@ -2057,6 +1870,7 @@
       "default#TYPES_ARTBOOK_AND_SOUNDTRACK_NAME": "Libro de ilustraciones y banda sonora",
       "default#TYPES_EVENT_1_NAME": "Evento 1",
       "default#TYPES_EVENT_2_NAME": "Evento 2",
+      "default#TYPES_EVENT_3_NAME": "Evento 3",
       "default#TYPES_EVENT_NAME": "Evento",
       "default#TYPES_LOCALIZATION_1_NAME": "Localización 1",
       "default#TYPES_LOCALIZATION_2_NAME": "Localización 2",
@@ -2148,7 +1962,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "Escanea el código QR con tu dispositivo móvil para descargar el juego.",
       "default#PLAY_DISABLED_MESSAGE": "Este juego todavía no se puede jugar.",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "Es necesaria la compra para jugar este juego.",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Actualización obligatoria de Battle.net",
       "default#QUICK_LINK_AVAILABLE_BETA": "Beta disponible",
       "default#QUICK_LINK_DIGITAL_BONUSES": "Bonificaciones digitales",
       "default#QUICK_LINK_FAVORITE": "Agregar a favoritos",
@@ -2175,6 +1988,7 @@
       "default#TYPES_ARTBOOK_AND_SOUNDTRACK_NAME": "Libro de arte y banda sonora",
       "default#TYPES_EVENT_1_NAME": "Evento 1",
       "default#TYPES_EVENT_2_NAME": "Evento 2",
+      "default#TYPES_EVENT_3_NAME": "Evento 3",
       "default#TYPES_EVENT_NAME": "Evento",
       "default#TYPES_LOCALIZATION_1_NAME": "Localización 1",
       "default#TYPES_LOCALIZATION_2_NAME": "Localización 2",
@@ -2267,7 +2081,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "Scannez le code QR avec votre appareil mobile pour télécharger le jeu.",
       "default#PLAY_DISABLED_MESSAGE": "Il n’est pas encore possible de jouer à ce jeu.",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "L’achat du jeu est requis pour jouer.",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Mise à jour de Battle.net requise",
       "default#QUICK_LINK_AVAILABLE_BETA": "Bêta disponible",
       "default#QUICK_LINK_DIGITAL_BONUSES": "Bonus numériques",
       "default#QUICK_LINK_FAVORITE": "Ajouter aux favoris",
@@ -2293,6 +2106,7 @@
       "default#TYPES_BETA_NAME": "Bêta",
       "default#TYPES_EVENT_1_NAME": "Évènement 1",
       "default#TYPES_EVENT_2_NAME": "Évènement 2",
+      "default#TYPES_EVENT_3_NAME": "Évènement 3",
       "default#TYPES_EVENT_NAME": "Évènement",
       "default#TYPES_LOCALIZATION_1_NAME": "Localisation 1",
       "default#TYPES_LOCALIZATION_2_NAME": "Localisation 2",
@@ -2382,7 +2196,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "Scansiona il codice QR con il tuo dispositivo mobile per scaricare il gioco.",
       "default#PLAY_DISABLED_MESSAGE": "Questo gioco non può ancora essere lanciato.",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "Acquisto necessario per giocare al gioco.",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Aggiornamento necessario Battle.net",
       "default#QUICK_LINK_AVAILABLE_BETA": "Beta disponibile",
       "default#QUICK_LINK_DIGITAL_BONUSES": "Bonus digitali",
       "default#QUICK_LINK_FAVORITE": "Aggiungi ai preferiti",
@@ -2410,6 +2223,7 @@
       "default#TYPES_DEV_NAME": "Sviluppo",
       "default#TYPES_EVENT_1_NAME": "Evento 1",
       "default#TYPES_EVENT_2_NAME": "Evento 2",
+      "default#TYPES_EVENT_3_NAME": "Evento 3",
       "default#TYPES_EVENT_NAME": "Evento",
       "default#TYPES_LOCALIZATION_1_NAME": "Localizzazione 1",
       "default#TYPES_LOCALIZATION_2_NAME": "Localizzazione 2",
@@ -2502,7 +2316,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "モバイル端末でQRコードをスキャンしてゲームをダウンロードできます。",
       "default#PLAY_DISABLED_MESSAGE": "このゲームはまだプレイできません",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "このゲームをプレイするには購入が必要です。",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Battle.netをアップデートしてください",
       "default#QUICK_LINK_AVAILABLE_BETA": "ベータが利用可能",
       "default#QUICK_LINK_DIGITAL_BONUSES": "デジタル特典",
       "default#QUICK_LINK_FAVORITE": "お気に入りに追加",
@@ -2531,6 +2344,7 @@
       "default#TYPES_DEV_NAME": "開発",
       "default#TYPES_EVENT_1_NAME": "イベント1",
       "default#TYPES_EVENT_2_NAME": "イベント2",
+      "default#TYPES_EVENT_3_NAME": "イベント3",
       "default#TYPES_EVENT_NAME": "イベント",
       "default#TYPES_LOCALIZATION_1_NAME": "ローカライズ 1",
       "default#TYPES_LOCALIZATION_2_NAME": "ローカライズ 2",
@@ -2623,7 +2437,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "모바일 기기로 QR 코드를 스캔하면 게임을 다운로드할 수 있습니다.",
       "default#PLAY_DISABLED_MESSAGE": "이 게임은 아직 플레이할 수 없습니다.",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "구매 시 플레이할 수 있습니다.",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Battle.net 필수 업데이트",
       "default#QUICK_LINK_AVAILABLE_BETA": "베타 이용 가능",
       "default#QUICK_LINK_BLIZZARD_SUPPORT": "블리자드 고객지원",
       "default#QUICK_LINK_DIGITAL_BONUSES": "디지털 보너스",
@@ -2655,6 +2468,7 @@
       "default#TYPES_DEV_NAME": "개발",
       "default#TYPES_EVENT_1_NAME": "이벤트 1",
       "default#TYPES_EVENT_2_NAME": "이벤트 2",
+      "default#TYPES_EVENT_3_NAME": "이벤트 3",
       "default#TYPES_EVENT_NAME": "이벤트",
       "default#TYPES_LOCALIZATION_1_NAME": "현지화 1",
       "default#TYPES_LOCALIZATION_2_NAME": "현지화 2",
@@ -2748,7 +2562,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "Zeskanuj kod QR urządzeniem mobilnym, aby pobrać grę.",
       "default#PLAY_DISABLED_MESSAGE": "W tę grę nie można jeszcze zagrać.",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "Do gry wymagany jest zakup.",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Wymagana aktualizacja Battle.netu",
       "default#QUICK_LINK_AVAILABLE_BETA": "Dostępna beta",
       "default#QUICK_LINK_DIGITAL_BONUSES": "Bonusy cyfrowe",
       "default#QUICK_LINK_FAVORITE": "Dodaj do ulubionych",
@@ -2775,6 +2588,7 @@
       "default#TYPES_ARTBOOK_AND_SOUNDTRACK_NAME": "Artbook i ścieżka dźwiękowa",
       "default#TYPES_EVENT_1_NAME": "Wydarzenie 1",
       "default#TYPES_EVENT_2_NAME": "Wydarzenie 2",
+      "default#TYPES_EVENT_3_NAME": "Wydarzenie 3",
       "default#TYPES_EVENT_NAME": "Wydarzenie",
       "default#TYPES_LOCALIZATION_1_NAME": "Lokalizacja 1",
       "default#TYPES_LOCALIZATION_2_NAME": "Lokalizacja 2",
@@ -2867,7 +2681,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "Escaneie o código QR com seu dispositivo móvel para baixar o jogo.",
       "default#PLAY_DISABLED_MESSAGE": "Este jogo ainda não está disponível.",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "Compra necessária para jogar este jogo.",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Atualização do Battle.net necessária",
       "default#QUICK_LINK_AVAILABLE_BETA": "Beta disponível",
       "default#QUICK_LINK_DIGITAL_BONUSES": "Bônus Digitais",
       "default#QUICK_LINK_FAVORITE": "Adicionar aos Favoritos",
@@ -2894,6 +2707,7 @@
       "default#TYPES_ARTBOOK_AND_SOUNDTRACK_NAME": "Livro de Artes e Trilha Sonora",
       "default#TYPES_EVENT_1_NAME": "Evento 1",
       "default#TYPES_EVENT_2_NAME": "Evento 2",
+      "default#TYPES_EVENT_3_NAME": "Evento 3",
       "default#TYPES_EVENT_NAME": "Evento",
       "default#TYPES_LOCALIZATION_1_NAME": "Localização 1",
       "default#TYPES_LOCALIZATION_2_NAME": "Localização 2",
@@ -2997,7 +2811,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "Отсканируйте QR-код с помощью своего мобильного устройства, чтобы загрузить игру.",
       "default#PLAY_DISABLED_MESSAGE": "Запуск этой игры пока невозможен.",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "Необходимо приобрести игру.",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Критическое обновление Battle.net",
       "default#QUICK_LINK_AVAILABLE_BETA": "Бета началась",
       "default#QUICK_LINK_DIGITAL_BONUSES": "Цифровые дополнения",
       "default#QUICK_LINK_FAVORITE": "Добавить в избранное",
@@ -3025,6 +2838,7 @@
       "default#TYPES_BETA_NAME": "Бета",
       "default#TYPES_EVENT_1_NAME": "Событие 1",
       "default#TYPES_EVENT_2_NAME": "Событие 2",
+      "default#TYPES_EVENT_3_NAME": "Событие 3",
       "default#TYPES_EVENT_NAME": "Событие",
       "default#TYPES_LOCALIZATION_1_NAME": "Локализация 1",
       "default#TYPES_LOCALIZATION_2_NAME": "Локализация 2",
@@ -3112,7 +2926,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "สแกนรหัส QR ด้วยอุปกรณ์มือถือของคุณเพื่อดาวน์โหลดเกม",
       "default#PLAY_DISABLED_MESSAGE": "คุณยังไม่สามารถเล่นเกมนี้ได้",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "ต้องมีการซื้อเพื่อเล่นเกม",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Battle.net จำเป็นต้องอัพเดต",
       "default#QUICK_LINK_AVAILABLE_BETA": "มีเบต้า",
       "default#QUICK_LINK_DIGITAL_BONUSES": "โบนัสดิจิทัล",
       "default#QUICK_LINK_FAVORITE": "เพิ่มไปยังรายการโปรด",
@@ -3142,6 +2955,7 @@
       "default#TYPES_DEV_NAME": "พัฒนา",
       "default#TYPES_EVENT_1_NAME": "กิจกรรม 1",
       "default#TYPES_EVENT_2_NAME": "กิจกรรม 2",
+      "default#TYPES_EVENT_3_NAME": "กิจกรรม 3",
       "default#TYPES_EVENT_NAME": "กิจกรรม",
       "default#TYPES_RETAIL_NAME": "ขายปลีก",
       "default#TYPES_SUBMISSION_NAME": "เนื้อหาที่ส่ง",
@@ -3228,7 +3042,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "使用您的移动设备扫描二维码下载游戏。",
       "default#PLAY_DISABLED_MESSAGE": "暂时无法进行游戏。",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "需要购买才能游玩。",
-      "default#PLAY_DISABLED_UPDATE_BNET": "战网所需更新",
       "default#QUICK_LINK_AVAILABLE_BETA": "Beta测试服已开放",
       "default#QUICK_LINK_DIGITAL_BONUSES": "数字奖励",
       "default#QUICK_LINK_FAVORITE": "添加至偏好",
@@ -3257,6 +3070,7 @@
       "default#TYPES_DEV_NAME": "开发",
       "default#TYPES_EVENT_1_NAME": "活动1",
       "default#TYPES_EVENT_2_NAME": "活动2",
+      "default#TYPES_EVENT_3_NAME": "活动3",
       "default#TYPES_EVENT_NAME": "活动",
       "default#TYPES_LOCALIZATION_1_NAME": "本地化 1",
       "default#TYPES_LOCALIZATION_2_NAME": "本地化 2",
@@ -3347,7 +3161,6 @@
       "default#MOBILE_QR_CODE_DOWNLOAD": "使用行動裝置掃描 QR 碼以下載遊戲。",
       "default#PLAY_DISABLED_MESSAGE": "還無法執行這個遊戲。",
       "default#PLAY_DISABLED_MESSAGE_PURCHASE": "需要購買遊戲才可遊玩。",
-      "default#PLAY_DISABLED_UPDATE_BNET": "Battle.net 需要更新",
       "default#QUICK_LINK_AVAILABLE_BETA": "Beta 測試已正式推出",
       "default#QUICK_LINK_DIGITAL_BONUSES": "數位特典",
       "default#QUICK_LINK_FAVORITE": "加入至最愛",
@@ -3377,6 +3190,7 @@
       "default#TYPES_DEV_NAME": "開發版本",
       "default#TYPES_EVENT_1_NAME": "活動1",
       "default#TYPES_EVENT_2_NAME": "活動2",
+      "default#TYPES_EVENT_3_NAME": "活動3",
       "default#TYPES_EVENT_NAME": "活動",
       "default#TYPES_LOCALIZATION_1_NAME": "在地化 1",
       "default#TYPES_LOCALIZATION_2_NAME": "在地化 2",

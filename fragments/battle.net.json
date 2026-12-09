@@ -65,10 +65,7 @@
     {"id": "cn_auto_login", "requires": true},
     {"id": "collapsible_social_panel", "requires": true},
     {"id": "content_ui", "requires": true},
-    {
-      "id": "content_ui_game_launch",
-      "requires": {"op": "greater_equal", "type": "client_version", "version": "2.37.0"}
-    },
+    {"id": "content_ui_game_launch", "requires": true},
     {"disabled_tag": "token_share_control", "id": "cui_token", "requires": true, "tag": "token_share_variant"},
     {"id": "default_startup_screen", "requires": true},
     {"id": "disable_friend_note", "requires": false},
@@ -78,25 +75,7 @@
       "requires": {"any_of": [{"include": "CN", "type": "login_region"}, {"type": "is_handheld"}]}
     },
     {"id": "disable_invite_link", "requires": {"include": "CN", "type": "login_region"}},
-    {
-      "id": "disable_takeovers",
-      "requires": {
-        "any_of": [
-          {"type": "is_handheld"},
-          {
-            "all_of": [
-              {"include": "CN", "type": "login_region"},
-              {
-                "any_of": [
-                  {"op": "equal", "type": "client_version", "version": "2.33.0"},
-                  {"op": "equal", "type": "client_version", "version": "2.33.1"}
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    },
+    {"id": "disable_takeovers", "requires": {"type": "is_handheld"}},
     {"id": "disable_voice_chat", "requires": {"include": "CN", "type": "login_region"}},
     {"id": "entitlements_drive_gametime_ux", "requires": false},
     {
@@ -119,14 +98,14 @@
     {
       "disabled_tag": "hub_groups_disabled",
       "id": "hub_groups_enabled",
-      "requires": {"op": "greater_equal", "type": "client_version", "version": "2.53.4"},
+      "requires": true,
       "tag": "hub_groups_enabled",
       "toggle_default": false,
       "toggle_revision": 1,
       "toggleable": true
     },
-    {"id": "hub_toggle", "requires": {"op": "greater_equal", "type": "client_version", "version": "2.53.4"}},
-    {"id": "hub_toggle_nfe", "requires": {"op": "greater_equal", "type": "client_version", "version": "2.53.4"}},
+    {"id": "hub_toggle", "requires": true},
+    {"id": "hub_toggle_nfe", "requires": true},
     {"id": "install_packages", "requires": {"type": "agent_version", "version": "2.22.3"}},
     {
       "id": "last_played",
@@ -161,13 +140,10 @@
       "requires": true,
       "tag": "per_account_browser_cache_variant"
     },
-    {
-      "id": "play_selector_button_nfe",
-      "requires": {"op": "greater_equal", "type": "client_version", "version": "2.53.4"}
-    },
+    {"id": "play_selector_button_nfe", "requires": true},
     {"id": "quick_action", "requires": true},
     {"id": "refresh_friend_tooltip", "requires": true},
-    {"id": "region_selection_nfe", "requires": {"op": "greater_equal", "type": "client_version", "version": "2.50.1"}},
+    {"id": "region_selection_nfe", "requires": true},
     {"id": "rpc_warning_telemetry", "requires": {"pipeline": "beta", "type": "client_pipeline"}},
     {"id": "shared_container_installs", "requires": true},
     {"id": "sc2_account_selection_dialog", "requires": true},

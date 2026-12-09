@@ -10,7 +10,6 @@
   "fragment_id": "fenris_newplaypanelcn",
   "products": [
     {
-      "base": {"types": {"retail": {"background": "fenris_newplaypanelcn#FENRIS_BACKGROUND"}}},
       "id": "Fen",
       "variants": {
         "FenX1": {

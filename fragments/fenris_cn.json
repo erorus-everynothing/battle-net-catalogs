@@ -1,6 +1,10 @@
 {
   "files": {
     "default": {
+      "fenris_cn#FENRIS_BACKGROUND": {
+        "hash": "2e8429d06218b86c03b41accf0b23da7",
+        "name": "resources/fenris/background_fenris_new_panel.webp"
+      },
       "fenris_cn#FENRIS_CN_LOGO": {
         "hash": "3b436ee16bb2da66dd6c397b07a95d9f",
         "name": "resources/fenris/logo_fenris_cn.png"
@@ -19,7 +23,6 @@
   "products": [
     {
       "base": {
-        "alt_content_url": "nydus://client/shop/embedded/product/diablo-iv",
         "install_background": "fenris_cn#FENRIS_CN_REGION_INSTALL_BACKGROUND",
         "key_art": "fenris_cn#FENRIS_CN_REGION_KEY_ART",
         "locale_support_flag": "primary_locale",
@@ -79,10 +82,12 @@
         "FenX1": {
           "types": {
             "ptr": {
+              "background": "fenris_cn#FENRIS_BACKGROUND",
               "install_background": "fenris_cn#FENRIS_CN_REGION_INSTALL_BACKGROUND",
               "logo": "fenris_cn#FENRIS_CN_LOGO"
             },
             "retail": {
+              "background": "fenris_cn#FENRIS_BACKGROUND",
               "install_background": "fenris_cn#FENRIS_CN_REGION_INSTALL_BACKGROUND",
               "logo": "fenris_cn#FENRIS_CN_LOGO"
             }

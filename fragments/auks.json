@@ -67,6 +67,7 @@
     "auks_event_2": {"requires_sso_token": true, "tact_product": "auksese"},
     "auks_event_3": {"requires_sso_token": true, "tact_product": "aukse"},
     "auks_event_4": {"requires_sso_token": true, "tact_product": "aukse2"},
+    "auks_event_5": {"requires_sso_token": true, "tact_product": "aukse3"},
     "auks_rc": {"requires_sso_token": true, "tact_product": "auksrc"},
     "auks_rc_2": {"requires_sso_token": true, "tact_product": "auksrc2"},
     "auks_tournament": {"requires_sso_token": true, "tact_product": "auksesp"},
@@ -276,6 +277,15 @@
             "selector_display_name": "default#TYPES_EVENT_2_NAME",
             "supported_regions": ["US", "EU", "KR", "XX"],
             "uid": "auks_event_4"
+          },
+          "auks_event_5": {
+            "region_permission_flags": {
+              "default": "requires_account_visible",
+              "overrides": [{"CN": "disabled_invisible", "override_type": "region"}]
+            },
+            "selector_display_name": "default#TYPES_EVENT_3_NAME",
+            "supported_regions": ["US", "EU", "KR", "XX"],
+            "uid": "auks_event_5"
           },
           "beta": {
             "auto_favorite_on_grant": true,
@@ -573,6 +583,10 @@
           "actions": [{"add_product": {"product_id": {"id": "AUKS", "type": "auks_event_4"}}}],
           "match": {"license_id": [854066, 473534]}
         },
+        {
+          "actions": [{"add_product": {"product_id": {"id": "AUKS", "type": "auks_event_5"}}}],
+          "match": {"license_id": 1226831}
+        },
         {"actions": [{"add_product": {"product_id": {"id": "AUKS", "type": "rc"}}}], "match": {"license_id": 1118570}},
         {
           "actions": [{"add_product": {"product_id": {"id": "AUKS", "type": "rc_2"}}}],
@@ -826,6 +840,11 @@
         "category": "cat_event",
         "id": "auks_event_4",
         "product_defaults": {"name_style": "type_name_suffix", "rank": 2, "type_name": "default#TYPES_EVENT_2_NAME"}
+      },
+      {
+        "category": "cat_event",
+        "id": "auks_event_5",
+        "product_defaults": {"name_style": "type_name_suffix", "rank": 3, "type_name": "default#TYPES_EVENT_3_NAME"}
       }
     ]
   },

@@ -279,6 +279,14 @@
     "logo": "resources/auks/logo_cod_v2.png",
     "background": "resources/auks/background_cod_mw4.png"
   },
+  "aukse3": {
+    "tact": "aukse3",
+    "agent": "auks_event_5",
+    "base": "Call of Duty",
+    "type": "Event 3",
+    "logo": "resources/auks/logo_cod_v2.png",
+    "background": "resources/auks/background_cod_mw4.png"
+  },
   "auksese": {
     "tact": "auksese",
     "agent": "auks_event_2",
