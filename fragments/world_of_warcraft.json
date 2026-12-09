@@ -843,7 +843,13 @@
               "rank": 100,
               "requires": {
                 "any_of": [
-                  {"all_of": [{"type": "has_account"}, {"not": {"type": "is_virtual_license_only"}}]},
+                  {
+                    "all_of": [
+                      {"type": "has_account"},
+                      {"not": {"type": "is_virtual_license_only"}},
+                      {"not": {"type": "is_program_level_only"}}
+                    ]
+                  },
                   {"type": "is_managed_locally"}
                 ]
               }

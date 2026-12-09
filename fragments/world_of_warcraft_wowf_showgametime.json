@@ -1,0 +1,5 @@
+{
+  "fragment_id": "world_of_warcraft_wowf_showgametime",
+  "products": [{"base": {"types": {"wowf": {"show_game_time": true}}}, "id": "WoW"}],
+  "version": 30
+}

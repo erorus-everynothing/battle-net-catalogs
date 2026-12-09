@@ -1,0 +1,75 @@
+{
+  "fragment_id": "world_of_warcraft_wowf_trialtooltip_win",
+  "products": [
+    {
+      "base": {
+        "types": {
+          "wowf": {
+            "insufficient_game_time_tooltip": "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP",
+            "insufficient_game_time_tooltip_remarks": "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS"
+          }
+        }
+      },
+      "id": "WoW"
+    }
+  ],
+  "strings": {
+    "deDE": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "Spielt WOW: FOREVER kostenlos bis Stufe 10!",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "Die kostenlose Testversion enthält keinen Zugang zu WoW: Midnight oder WoW Classic"
+    },
+    "default": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "Play WOW: FOREVER free to level 10!",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "The free trial does not include WoW: Midnight or WoW Classic"
+    },
+    "esES": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "¡Juega gratis a WOW: FOREVER hasta el nivel 10!",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "La prueba gratuita no incluye WoW: Midnight ni WoW Classic"
+    },
+    "esMX": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "¡Juega a WOW: FOREVER gratis hasta el nivel 10!",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "La prueba gratis no incluye WoW: Midnight ni WoW Classic."
+    },
+    "frFR": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "Jouez gratuitement à WOW: FOREVER jusqu’au niveau 10 !",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "L’essai gratuit ne comprend ni WoW: Midnight ni WoW Classic."
+    },
+    "itIT": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "Prova WOW: FOREVER fino al livello 10!",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "La prova non include WoW: Midnight o WoW Classic"
+    },
+    "jaJP": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "「WOW: FOREVER」をレベル10まで無料でプレイ可能！",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "無料お試し版には「WoW: Midnight」と「WoW Classic」は含まれません"
+    },
+    "koKR": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "WoW: 포에버를 10 레벨까지 무료로 플레이하세요!",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "WoW: 한밤 또는 WoW 클래식은 무료 체험에 포함되지 않습니다"
+    },
+    "plPL": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "Zagraj w WOW:FOREVER za darmo do poziomu 10!",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "Darmowa wersja próbna nie obejmuje WoW: Midnight ani WoW Classic"
+    },
+    "ptBR": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "Jogue WoW: Forever de graça até o nível 10!",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "O teste gratuito não inclui WoW: Midnight nem WoW Classic."
+    },
+    "ruRU": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "Играйте в WOW: FOREVER бесплатно и развивайте героев до 10-го уровня!",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "Бесплатная пробная версия не включает доступ к WoW: Midnight и WoW Classic"
+    },
+    "thTH": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "เล่น WOW: FOREVER ฟรีเลเวล 10!",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "การทดลองเล่นฟรีไม่รวม WoW: Midnight หรือ WoW Classic"
+    },
+    "zhCN": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "免费试玩《魔兽世界》：“无限”，可升至10级！",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "免费试玩不适用于《魔兽世界》：“至暗之夜”和《魔兽世界》经典怀旧服。"
+    },
+    "zhTW": {
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP": "免費遊玩《魔獸世界：永恆》至 10 級！",
+      "world_of_warcraft_wowf_trialtooltip_win#WOW_FOREVER_TRIAL_TOOLTIP_REMARKS": "此免費試玩版不包括《魔獸世界：至暗之夜》或《魔獸世界》經典版"
+    }
+  },
+  "version": 30
+}

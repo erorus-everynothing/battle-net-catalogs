@@ -1,0 +1,34 @@
+{
+  "fragment_id": "world_of_warcraft_wowf_playstates_mac",
+  "products": [
+    {
+      "base": {
+        "play_state_config": {
+          "default_state": "unowned",
+          "states": [
+            {
+              "id": "owned",
+              "rank": 100,
+              "requires": {
+                "any_of": [
+                  {
+                    "all_of": [
+                      {"type": "has_account"},
+                      {"not": {"type": "is_virtual_license_only"}},
+                      {"not": {"type": "is_program_level_only"}},
+                      {"not": {"type": "is_game_time_expired_only"}}
+                    ]
+                  },
+                  {"type": "is_managed_locally"}
+                ]
+              }
+            }
+          ]
+        },
+        "starter_mode_from_play_state": true
+      },
+      "id": "WoWF"
+    }
+  ],
+  "version": 30
+}

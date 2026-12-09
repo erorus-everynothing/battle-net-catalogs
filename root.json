@@ -1499,7 +1499,7 @@
         ]
       }
     },
-    {"hash": "53514b87e8acfeed3568f1506539a490", "name": "world_of_warcraft"},
+    {"hash": "83b661129d3c4fadf81391a05929ae8d", "name": "world_of_warcraft"},
     {
       "hash": "31100b5169ffc17150911f406b82cd91",
       "name": "world_of_warcraft_alphanotdeprecatedwithnewlicense",
@@ -1610,6 +1610,44 @@
         "all_of": [
           {"platform": "win", "type": "platform"},
           {"none_of": [{"platform": "win", "type": "platform", "version": "10.0"}]}
+        ]
+      }
+    },
+    {
+      "hash": "6a3a8c3a91e9465e5cbe8acec4110362",
+      "name": "world_of_warcraft_wowf_playstates_mac",
+      "requires": {
+        "all_of": [
+          {"op": "greater_equal", "type": "client_version", "version": "2.54.0"},
+          {"platform": "mac", "type": "platform"},
+          {"none_of": [{"include": "CN", "type": "login_region"}]}
+        ]
+      }
+    },
+    {
+      "hash": "e1d942f56fdd7e78775093a3b4c58b35",
+      "name": "world_of_warcraft_wowf_showgametime",
+      "requires": {"op": "greater_equal", "type": "client_version", "version": "2.54.0"}
+    },
+    {
+      "hash": "5a9a4f366e029ffcc3e72aa750bb2535",
+      "name": "world_of_warcraft_wowf_trialtooltip_win",
+      "requires": {
+        "all_of": [
+          {"op": "greater_equal", "type": "client_version", "version": "2.54.0"},
+          {"platform": "win", "type": "platform", "version": "10.0"},
+          {"none_of": [{"include": "CN", "type": "login_region"}]}
+        ]
+      }
+    },
+    {
+      "hash": "6409b4ad002eaf71ebfe5b401a0dbd47",
+      "name": "world_of_warcraft_wowf_tryforfree_win",
+      "requires": {
+        "all_of": [
+          {"op": "greater_equal", "type": "client_version", "version": "2.54.0"},
+          {"platform": "win", "type": "platform", "version": "10.0"},
+          {"none_of": [{"include": "CN", "type": "login_region"}]}
         ]
       }
     },
