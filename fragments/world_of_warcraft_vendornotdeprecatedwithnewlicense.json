@@ -1,0 +1,23 @@
+{
+  "fragment_id": "world_of_warcraft_vendornotdeprecatedwithnewlicense",
+  "products": [
+    {
+      "base": {
+        "types": {
+          "vendor": {"deprecated": false},
+          "vendor_10": {"deprecated": false},
+          "vendor_2": {"deprecated": false},
+          "vendor_3": {"deprecated": false},
+          "vendor_4": {"deprecated": false},
+          "vendor_5": {"deprecated": false},
+          "vendor_6": {"deprecated": false},
+          "vendor_7": {"deprecated": false},
+          "vendor_8": {"deprecated": false},
+          "vendor_9": {"deprecated": false}
+        }
+      },
+      "id": "WoW"
+    }
+  ],
+  "version": 30
+}

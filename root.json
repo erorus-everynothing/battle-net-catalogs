@@ -1319,7 +1319,7 @@
         ]
       }
     },
-    {"hash": "83b661129d3c4fadf81391a05929ae8d", "name": "world_of_warcraft"},
+    {"hash": "a015d34efe7bc68fbf8c0ac33f29cbb4", "name": "world_of_warcraft"},
     {
       "hash": "31100b5169ffc17150911f406b82cd91",
       "name": "world_of_warcraft_alphanotdeprecatedwithnewlicense",
@@ -1412,6 +1412,11 @@
       "requires": {
         "all_of": [{"not": {"id": "hub_groups_enabled", "type": "feature"}}, {"include": "CN", "type": "login_region"}]
       }
+    },
+    {
+      "hash": "1b806b4faade9c3827ec6195d0663409",
+      "name": "world_of_warcraft_vendornotdeprecatedwithnewlicense",
+      "requires": {"licenses": [1231840], "type": "licenses"}
     },
     {
       "hash": "31e6850dcc19f04beb009b8a5d7baa39",

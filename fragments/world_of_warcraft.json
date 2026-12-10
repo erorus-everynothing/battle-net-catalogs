@@ -1086,16 +1086,56 @@
             "show_game_time": true,
             "supported_regions": ["US", "EU", "KR", "CN"]
           },
-          "vendor": {"selector_display_name": "world_of_warcraft#WOW_VENDOR_NAME", "uid": "wow_vendor"},
-          "vendor_10": {"selector_display_name": "world_of_warcraft#WOW_VENDOR_10_NAME", "uid": "wow_vendor10"},
-          "vendor_2": {"selector_display_name": "world_of_warcraft#WOW_VENDOR_2_NAME", "uid": "wow_vendor2"},
-          "vendor_3": {"selector_display_name": "world_of_warcraft#WOW_VENDOR_3_NAME", "uid": "wow_vendor3"},
-          "vendor_4": {"selector_display_name": "world_of_warcraft#WOW_VENDOR_4_NAME", "uid": "wow_vendor4"},
-          "vendor_5": {"selector_display_name": "world_of_warcraft#WOW_VENDOR_5_NAME", "uid": "wow_vendor5"},
-          "vendor_6": {"selector_display_name": "world_of_warcraft#WOW_VENDOR_6_NAME", "uid": "wow_vendor6"},
-          "vendor_7": {"selector_display_name": "world_of_warcraft#WOW_VENDOR_7_NAME", "uid": "wow_vendor7"},
-          "vendor_8": {"selector_display_name": "world_of_warcraft#WOW_VENDOR_8_NAME", "uid": "wow_vendor8"},
-          "vendor_9": {"selector_display_name": "world_of_warcraft#WOW_VENDOR_9_NAME", "uid": "wow_vendor9"},
+          "vendor": {
+            "deprecated": true,
+            "selector_display_name": "world_of_warcraft#WOW_VENDOR_NAME",
+            "uid": "wow_vendor"
+          },
+          "vendor_10": {
+            "deprecated": true,
+            "selector_display_name": "world_of_warcraft#WOW_VENDOR_10_NAME",
+            "uid": "wow_vendor10"
+          },
+          "vendor_2": {
+            "deprecated": true,
+            "selector_display_name": "world_of_warcraft#WOW_VENDOR_2_NAME",
+            "uid": "wow_vendor2"
+          },
+          "vendor_3": {
+            "deprecated": true,
+            "selector_display_name": "world_of_warcraft#WOW_VENDOR_3_NAME",
+            "uid": "wow_vendor3"
+          },
+          "vendor_4": {
+            "deprecated": true,
+            "selector_display_name": "world_of_warcraft#WOW_VENDOR_4_NAME",
+            "uid": "wow_vendor4"
+          },
+          "vendor_5": {
+            "deprecated": true,
+            "selector_display_name": "world_of_warcraft#WOW_VENDOR_5_NAME",
+            "uid": "wow_vendor5"
+          },
+          "vendor_6": {
+            "deprecated": true,
+            "selector_display_name": "world_of_warcraft#WOW_VENDOR_6_NAME",
+            "uid": "wow_vendor6"
+          },
+          "vendor_7": {
+            "deprecated": true,
+            "selector_display_name": "world_of_warcraft#WOW_VENDOR_7_NAME",
+            "uid": "wow_vendor7"
+          },
+          "vendor_8": {
+            "deprecated": true,
+            "selector_display_name": "world_of_warcraft#WOW_VENDOR_8_NAME",
+            "uid": "wow_vendor8"
+          },
+          "vendor_9": {
+            "deprecated": true,
+            "selector_display_name": "world_of_warcraft#WOW_VENDOR_9_NAME",
+            "uid": "wow_vendor9"
+          },
           "wow_classic": {
             "background": "world_of_warcraft#WOW_BACKGROUND_CLASSIC_MOP",
             "breaking_news_url": "nydus://client/wow-mop/alert",
@@ -1616,7 +1656,7 @@
             {"add_product": {"level": "program", "product_id": {"id": "WoWPTR", "type": "vendor_9"}}},
             {"add_product": {"level": "program", "product_id": {"id": "WoWPTR", "type": "vendor_10"}}}
           ],
-          "match": {"license_id": [1049662]}
+          "match": {"license_id": [1231840, 1049662]}
         },
         {
           "actions": [
