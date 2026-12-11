@@ -140,7 +140,7 @@
         ],
         "starter_mode_when_offline": true,
         "supported_platforms": ["win"],
-        "tab_order": 29,
+        "tab_order": 30,
         "title_id": 1447645266,
         "types": {
           "beta": {

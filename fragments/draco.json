@@ -1,0 +1,121 @@
+{
+  "files": {
+    "default": {
+      "draco#DRACO_BACKGROUND": {
+        "hash": "6f7dec2f4a66ecc288d307c636b8fcaa",
+        "name": "resources/draco/background_draco.png"
+      },
+      "draco#DRACO_ICON_SVG": {"hash": "aebdcb57aef99a96772e7bc4b58d6d29", "name": "resources/draco/icon_draco.svg"},
+      "draco#DRACO_KEY_ART": {
+        "hash": "be6612c9d5deffed3263317116714d1c",
+        "name": "resources/draco/key_art_draco_enus.jpg"
+      },
+      "draco#DRACO_LOGO": {"hash": "2451a998a984a06da8081bf72c873efe", "name": "resources/draco/logo_draco_enus.png"}
+    },
+    "koKR": {
+      "draco#DRACO_KEY_ART": {
+        "hash": "8cb76bf4419ae617cdc40b1b4dcb72f6",
+        "name": "resources/draco/key_art_draco_kokr.jpg"
+      },
+      "draco#DRACO_LOGO": {"hash": "8225d8742cecc16649018eaebcbd5b38", "name": "resources/draco/logo_draco_kokr.png"}
+    },
+    "plPL": {
+      "draco#DRACO_KEY_ART": {
+        "hash": "68aff683125b9080718ee54d121fbbc3",
+        "name": "resources/draco/key_art_draco_plpl.jpg"
+      },
+      "draco#DRACO_LOGO": {"hash": "a1fb42c2cc89673b8edbc842eb85f453", "name": "resources/draco/logo_draco_plpl.png"}
+    },
+    "ruRU": {
+      "draco#DRACO_KEY_ART": {
+        "hash": "fc8c88438911986507cb997376a68fd4",
+        "name": "resources/draco/key_art_draco_ruru.jpg"
+      },
+      "draco#DRACO_LOGO": {"hash": "2dc048ef94a2640112b417ee971f0f19", "name": "resources/draco/logo_draco_ruru.png"}
+    },
+    "zhCN": {
+      "draco#DRACO_KEY_ART": {
+        "hash": "fe0dfc7b5e0f5efffad41ae9fa3ba56b",
+        "name": "resources/draco/key_art_draco_zhcn.jpg"
+      },
+      "draco#DRACO_LOGO": {"hash": "c896ceec4ea3c03296448d383ca77406", "name": "resources/draco/logo_draco_zhcn.png"}
+    },
+    "zhTW": {
+      "draco#DRACO_KEY_ART": {
+        "hash": "5e55c4a63e12a1d532b4e3c8fe886b1d",
+        "name": "resources/draco/key_art_draco_zhtw.jpg"
+      },
+      "draco#DRACO_LOGO": {"hash": "1a18e1b92b79b734ee9ca3fae499d43a", "name": "resources/draco/logo_draco_zhtw.png"}
+    }
+  },
+  "fragment_id": "draco",
+  "products": [
+    {
+      "base": {
+        "alt_content_url": "nydus://client/shop/embedded/product/the-witcher-4",
+        "background": "draco#DRACO_BACKGROUND",
+        "default_product_type": "event",
+        "icon_svg": "draco#DRACO_ICON_SVG",
+        "install_disabled_message": "default#INSTALL_DISABLED_MESSAGE",
+        "key_art": "draco#DRACO_KEY_ART",
+        "logo": "draco#DRACO_LOGO",
+        "milestone": {"state": "new"},
+        "name": "draco#DRACO_NAME",
+        "name_style": "default",
+        "program_id": "DRAC",
+        "region_permission_flags": {"default": "requires_account_visible"},
+        "starter_background": "draco#DRACO_BACKGROUND",
+        "starter_items": [
+          {
+            "action": {
+              "external": true,
+              "target": "external",
+              "type": "url",
+              "url": "https://www.thewitcher.com/witcher4"
+            },
+            "id": "website",
+            "label": "default#STARTER_ITEM_WEBSITE",
+            "rank": 1,
+            "style": "link",
+            "type": "button"
+          }
+        ],
+        "starter_logo": "draco#DRACO_LOGO",
+        "starter_mode_when_offline": false,
+        "supported_platforms": ["win"],
+        "supported_regions": ["GLOBAL"],
+        "supports_starter_mode": true,
+        "tab_order": 3,
+        "uid": "drac",
+        "unsupported_platform_behavior": "disabled_install"
+      },
+      "id": "DRAC"
+    }
+  ],
+  "program_configuration": {
+    "DRAC": {
+      "run_each_rule": [
+        {
+          "actions": [{"add_product": {"level": "program", "product_id": {"id": "DRAC", "type": "event"}}}],
+          "match": true
+        }
+      ]
+    }
+  },
+  "strings": {
+    "deDE": {"draco#DRACO_NAME": "The Witcher 4"},
+    "default": {"draco#DRACO_NAME": "The Witcher 4"},
+    "esES": {"draco#DRACO_NAME": "The Witcher 4"},
+    "esMX": {"draco#DRACO_NAME": "The Witcher 4"},
+    "frFR": {"draco#DRACO_NAME": "The Witcher 4"},
+    "itIT": {"draco#DRACO_NAME": "The Witcher 4"},
+    "jaJP": {"draco#DRACO_NAME": "ウィッチャー４"},
+    "koKR": {"draco#DRACO_NAME": "더 위쳐 4"},
+    "plPL": {"draco#DRACO_NAME": "Wiedźmin 4"},
+    "ptBR": {"draco#DRACO_NAME": "The Witcher 4"},
+    "ruRU": {"draco#DRACO_NAME": "Ведьмак 4"},
+    "zhCN": {"draco#DRACO_NAME": "《巫师 4》"},
+    "zhTW": {"draco#DRACO_NAME": "《巫师 4》"}
+  },
+  "version": 30
+}

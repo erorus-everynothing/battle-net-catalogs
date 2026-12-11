@@ -147,7 +147,6 @@
         "kr_data_sharing_consent": "auks#AUKS_KR_DATA_SHARING_CONSENT",
         "kr_data_sharing_consent_type_id": 85,
         "logo": "auks#AUKS_LOGO_COD",
-        "milestone": {"state": "new"},
         "misc_flags": ["play_for_free"],
         "name": "auks#AUKS_NAME",
         "program_id": "AUKS",

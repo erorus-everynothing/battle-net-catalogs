@@ -175,7 +175,7 @@
         "supported_platforms": ["win"],
         "supported_regions": ["GLOBAL"],
         "supports_starter_mode": true,
-        "tab_order": 20,
+        "tab_order": 21,
         "title_id": 1095911763,
         "types": {
           "artbook": {

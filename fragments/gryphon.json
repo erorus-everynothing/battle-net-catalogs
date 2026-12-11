@@ -218,7 +218,7 @@
         "supported_platforms": ["win", "mobile"],
         "supported_regions": ["GLOBAL"],
         "supports_starter_mode": true,
-        "tab_order": 32,
+        "tab_order": 33,
         "title_id": 4674137,
         "types": {
           "dev": {

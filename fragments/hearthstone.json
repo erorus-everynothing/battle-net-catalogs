@@ -230,7 +230,7 @@
           }
         ],
         "supported_platforms": ["win", "mac", "mobile"],
-        "tab_order": 11,
+        "tab_order": 12,
         "title_id": 1465140039,
         "types": {
           "alpha": {

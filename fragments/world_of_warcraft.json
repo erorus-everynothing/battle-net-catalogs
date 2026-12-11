@@ -833,7 +833,6 @@
         "icon_svg": "world_of_warcraft#WOW_FOREVER_ICON_SVG",
         "key_art": "world_of_warcraft#WOW_FOREVER_KEY_ART",
         "logo": "world_of_warcraft#WOW_FOREVER_LOGO",
-        "milestone": {"state": "new"},
         "name": "world_of_warcraft#WOW_FOREVER_NAME",
         "play_state_config": {
           "default_state": "unowned",

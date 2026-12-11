@@ -174,7 +174,7 @@
         ],
         "supported_platforms": ["win"],
         "supports_starter_mode": true,
-        "tab_order": 34,
+        "tab_order": 35,
         "title_id": 1463898673,
         "types": {"retail": {"auto_favorite_on_grant": true, "supported_regions": ["GLOBAL"], "uid": "W1"}},
         "unsupported_platform_behavior": "disabled_install"

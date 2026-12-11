@@ -137,7 +137,7 @@
         "supported_platforms": ["win"],
         "supported_regions": ["US", "EU", "KR", "XX"],
         "supports_starter_mode": false,
-        "tab_order": 24,
+        "tab_order": 25,
         "title_id": 1096108883,
         "track_exit_code": true,
         "types": {

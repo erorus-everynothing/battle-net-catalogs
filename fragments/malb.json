@@ -120,7 +120,6 @@
         "key_art": "malb#MALBORK_KEY_ART",
         "locale_support_flag": "text_audio",
         "logo": "malb#MALBORK_LOGO",
-        "milestone": {"state": "new"},
         "misc_flags": [],
         "mobile_qr_code_text": "default#MOBILE_QR_CODE_DOWNLOAD",
         "name": "malb#MALBORK_NAME",
@@ -193,7 +192,7 @@
         "supported_regions": ["GLOBAL"],
         "supports_language_selection": true,
         "supports_starter_mode": true,
-        "tab_order": 3,
+        "tab_order": 10,
         "title_id": 1346720339,
         "types": {
           "retail": {

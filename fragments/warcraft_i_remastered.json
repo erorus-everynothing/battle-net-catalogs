@@ -177,7 +177,7 @@
         "supported_platforms": ["win"],
         "supported_regions": ["GLOBAL"],
         "supports_starter_mode": false,
-        "tab_order": 17,
+        "tab_order": 18,
         "title_id": 5714258,
         "types": {
           "retail": {
