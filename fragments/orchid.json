@@ -1,0 +1,119 @@
+{
+  "fragment_id": "orchid",
+  "installs": {
+    "hydr": {
+      "auto_update_policy": {
+        "meets_criteria": {"actioned_in_last_n_seconds": 1209600, "played_in_last_n_seconds": 2592000}
+      },
+      "requires_sso_token": true,
+      "sso_launch_argument": "-launcherlogin",
+      "tact_product": "hydr"
+    },
+    "hydr_retail_dev_1": {
+      "requires_sso_token": true,
+      "sso_launch_argument": "-launcherlogin",
+      "tact_product": "hydr-retail-dev-1"
+    },
+    "hydr_retail_rc": {
+      "requires_sso_token": true,
+      "sso_launch_argument": "-launcherlogin",
+      "tact_product": "hydr-retail-rc"
+    }
+  },
+  "products": [
+    {
+      "base": {
+        "alt_content_url": "nydus://client/shop/embedded/product/orchid",
+        "content_id": "orchid",
+        "default_product_type": "retail",
+        "genre": "default#GENRE_ACTION_RPG",
+        "handheld_status": ["handheld_unsupported"],
+        "heading_text": "default#QUICK_LINK_MOBILE",
+        "milestone": {"state": "new"},
+        "misc_flags": [],
+        "mobile_qr_code_text": "default#MOBILE_QR_CODE_DOWNLOAD",
+        "name": "orchid#ORCHID_NAME",
+        "post_launch_actions": ["game_session_monitor"],
+        "program_id": "HYDR",
+        "quick_links": [],
+        "region_permission_flags": {
+          "default": "requires_account",
+          "overrides": [
+            {"CN": "disabled_invisible", "override_type": "region"},
+            {
+              "BLR": "disabled_invisible",
+              "CHN": "disabled_invisible",
+              "RUS": "disabled_invisible",
+              "override_type": "country"
+            }
+          ]
+        },
+        "starter_items": [],
+        "starter_mode_when_offline": true,
+        "supported_platforms": ["win"],
+        "supported_regions": ["GLOBAL"],
+        "supports_language_selection": true,
+        "supports_starter_mode": true,
+        "tab_order": 3,
+        "title_id": 1346720339,
+        "types": {
+          "retail": {
+            "auto_favorite_on_grant": true,
+            "install_disabled_message": "default#INSTALL_DISABLED_MESSAGE",
+            "uid": "hydr"
+          },
+          "retail_dev_1": {
+            "auto_favorite_on_grant": true,
+            "supported_regions": ["GLOBAL", "XX"],
+            "supports_starter_mode": false,
+            "uid": "hydr_retail_dev_1"
+          },
+          "retail_rc": {
+            "auto_favorite_on_grant": true,
+            "supported_regions": ["GLOBAL", "XX"],
+            "supports_starter_mode": false,
+            "type_name": "default#TYPES_RETAIL_RC_NAME",
+            "uid": "hydr_retail_rc"
+          }
+        }
+      },
+      "id": "HYDR"
+    }
+  ],
+  "program_configuration": {
+    "HYDR": {
+      "run_each_rule": [
+        {
+          "actions": [{"add_product": {"level": "program", "product_id": {"id": "HYDR", "type": "retail_dev_1"}}}],
+          "match": {"license_id": 1231631}
+        }
+      ]
+    }
+  },
+  "strings": {"default": {"orchid#ORCHID_NAME": "Orchid"}},
+  "types": {
+    "definitions": [
+      {
+        "category": "cat_in_development",
+        "id": "retail_dev_1",
+        "product_defaults": {
+          "name_style": "type_name_suffix",
+          "rank": 1,
+          "supports_starter_mode": false,
+          "type_name": "default#TYPES_RETAIL_DEV_1_NAME"
+        }
+      },
+      {
+        "category": "cat_in_development",
+        "id": "retail_rc",
+        "product_defaults": {
+          "name_style": "type_name_suffix",
+          "rank": 2,
+          "supports_starter_mode": false,
+          "type_name": "default#TYPES_RETAIL_RC_NAME"
+        }
+      }
+    ]
+  },
+  "version": 30
+}

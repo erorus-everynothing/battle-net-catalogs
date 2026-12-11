@@ -1426,6 +1426,9 @@
     "logo": "resources/hearthstone/logo_hearthstone_v2.png",
     "background": "resources/hearthstone/phx_play_panel_hs.png"
   },
+  "hydr": {"tact": "hydr", "agent": "hydr", "base": "Orchid"},
+  "hydr-retail-dev-1": {"tact": "hydr-retail-dev-1", "agent": "hydr_retail_dev_1", "base": "Orchid"},
+  "hydr-retail-rc": {"tact": "hydr-retail-rc", "agent": "hydr_retail_rc", "base": "Orchid"},
   "kelpv1": {
     "tact": "kelpv1",
     "agent": "kelp_vendor_1",
