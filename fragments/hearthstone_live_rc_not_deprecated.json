@@ -1,0 +1,5 @@
+{
+  "fragment_id": "hearthstone_live_rc_not_deprecated",
+  "products": [{"base": {"types": {"hs_rc": {"deprecated": false}}}, "id": "WTCG"}],
+  "version": 30
+}

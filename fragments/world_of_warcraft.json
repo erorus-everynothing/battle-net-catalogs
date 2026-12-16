@@ -235,6 +235,18 @@
         "hash": "81086d0bdeffc63b5dd38bc84a7bc05b",
         "name": "resources/wow/hub_thumbnail_starter_enUS.webp"
       },
+      "world_of_warcraft#WOW_HUB_TAB_ICON_CLASSIC": {
+        "hash": "d3a1ae499478f6ed96a8e2309e8e43ff",
+        "name": "resources/wow/icon_wow_classic_mop_enUS.svg"
+      },
+      "world_of_warcraft#WOW_HUB_TAB_ICON_FOREVER": {
+        "hash": "6e0011a1e2431f748878674524cec034",
+        "name": "resources/wow/icon_wow_forever.svg"
+      },
+      "world_of_warcraft#WOW_HUB_TAB_ICON_RETAIL": {
+        "hash": "ae219f72dd18ce5917c261cbe449d3aa",
+        "name": "resources/wow/hub_icon_midnight.svg"
+      },
       "world_of_warcraft#WOW_ICON_MASSIVE": {
         "hash": "4db8441b6d5a71d7e763164763e7c9d6",
         "name": "resources/wow/icon_game_wow_massive.png"
@@ -377,6 +389,10 @@
         "hash": "9208392dfcacdda35ae32aec650389db",
         "name": "resources/wow/hub_thumbnail_starter_znCN.webp"
       },
+      "world_of_warcraft#WOW_HUB_TAB_ICON_CLASSIC": {
+        "hash": "5ddcf92d572576e15008da8b12854fa9",
+        "name": "resources/wow/icon_wow_classic_mop_zhCN.svg"
+      },
       "world_of_warcraft#WOW_INSTALL_BACKGROUND_MIDNIGHT": {
         "hash": "a9c3d09bf415436d3509dbc2a53bdacb",
         "name": "resources/wow/install_background_midnight_zhCN.jpg"
@@ -494,6 +510,10 @@
       "world_of_warcraft#WOW_HUB_PLAY_SELECTOR_THUMBNAIL_STARTER_EDITION": {
         "hash": "e726dc29ab738b8c3dcc9b0e31c05a38",
         "name": "resources/wow/hub_thumbnail_starter_znTW.webp"
+      },
+      "world_of_warcraft#WOW_HUB_TAB_ICON_CLASSIC": {
+        "hash": "35d87bf852b81ff0c35bf3425aea6034",
+        "name": "resources/wow/icon_wow_classic_mop_zhTW.svg"
       },
       "world_of_warcraft#WOW_INSTALL_BACKGROUND_MIDNIGHT": {
         "hash": "4d0d28cd9989fffc215289c8027d1f07",
@@ -749,6 +769,9 @@
         ],
         "handheld_status": ["handheld_unsupported"],
         "hub_group_id": "wow",
+        "hub_tab_icon": "world_of_warcraft#WOW_HUB_TAB_ICON_CLASSIC",
+        "hub_tab_order": 3,
+        "hub_tab_title": "world_of_warcraft#WOW_HUB_TAB_TITLE_CLASSIC",
         "icon_svg": "world_of_warcraft#WOW_CLASSIC_MOP_ICON_SVG",
         "key_art": "world_of_warcraft#WOW_CLASSIC_MOP_KEY_ART",
         "logo": "world_of_warcraft#WOW_CLASSIC_LOGO",
@@ -830,6 +853,9 @@
         ],
         "handheld_status": ["handheld_unsupported"],
         "hub_group_id": "wow",
+        "hub_tab_icon": "world_of_warcraft#WOW_HUB_TAB_ICON_FOREVER",
+        "hub_tab_order": 2,
+        "hub_tab_title": "world_of_warcraft#WOW_HUB_TAB_TITLE_FOREVER",
         "icon_svg": "world_of_warcraft#WOW_FOREVER_ICON_SVG",
         "key_art": "world_of_warcraft#WOW_FOREVER_KEY_ART",
         "logo": "world_of_warcraft#WOW_FOREVER_LOGO",
@@ -907,6 +933,9 @@
         ],
         "handheld_status": ["handheld_unsupported"],
         "hub_group_id": "wow",
+        "hub_tab_icon": "world_of_warcraft#WOW_HUB_TAB_ICON_RETAIL",
+        "hub_tab_order": 1,
+        "hub_tab_title": "world_of_warcraft#WOW_HUB_TAB_TITLE_MIDNIGHT",
         "icon_medium": "world_of_warcraft#WOW_ICON_MEDIUM",
         "icon_small": "world_of_warcraft#WOW_ICON_SMALL",
         "icon_svg": "world_of_warcraft#WOW_ICON_SVG",
@@ -1786,6 +1815,9 @@
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_BASE": "Classic Era",
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_HARDCORE": "Hardcore",
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_SOD": "Season of Discovery",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_CLASSIC": "Classic",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_FOREVER": "Forever",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_MIDNIGHT": "Midnight",
       "world_of_warcraft#WOW_INTERNAL_ALPHA_NAME": "Mainline Internal Test",
       "world_of_warcraft#WOW_LOOKING_FOR_WOW": "Looking for World of Warcraft?",
       "world_of_warcraft#WOW_LOOKING_FOR_WOW_CLASSIC": "Looking for World of Warcraft Classic?",
@@ -1978,6 +2010,9 @@
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_BASE": "클래식 시대",
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_HARDCORE": "하드코어",
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_SOD": "디스커버리 시즌",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_CLASSIC": "클래식",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_FOREVER": "포에버",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_MIDNIGHT": "한밤",
       "world_of_warcraft#WOW_INTERNAL_ALPHA_NAME": "정규 내부 테스트",
       "world_of_warcraft#WOW_LOOKING_FOR_WOW": "월드 오브 워크래프트를 찾으시나요?",
       "world_of_warcraft#WOW_LOOKING_FOR_WOW_CLASSIC": "WoW 클래식을 찾으시나요?",
@@ -2120,6 +2155,9 @@
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_BASE": "旧世经典服务器",
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_HARDCORE": "专家模式",
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_SOD": "探索赛季",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_CLASSIC": "经典怀旧服",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_FOREVER": "“无限”",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_MIDNIGHT": "“至暗之夜”",
       "world_of_warcraft#WOW_INTERNAL_ALPHA_NAME": "主线内测",
       "world_of_warcraft#WOW_LOOKING_FOR_WOW": "在寻找《魔兽世界》？",
       "world_of_warcraft#WOW_LOOKING_FOR_WOW_CLASSIC": "在寻找《魔兽世界》经典怀旧服？",
@@ -2170,6 +2208,9 @@
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_BASE": "經典時期",
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_HARDCORE": "專家模式",
       "world_of_warcraft#WOW_GAME_MODE_CLASSIC_ERA_SOD": "探索賽季",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_CLASSIC": "經典版",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_FOREVER": "《永恆》",
+      "world_of_warcraft#WOW_HUB_TAB_TITLE_MIDNIGHT": "《至暗之夜》",
       "world_of_warcraft#WOW_INTERNAL_ALPHA_NAME": "主線內部測試",
       "world_of_warcraft#WOW_LOOKING_FOR_WOW": "想要暢玩《魔獸世界》嗎？",
       "world_of_warcraft#WOW_LOOKING_FOR_WOW_CLASSIC": "想要暢玩《魔獸世界》經典版嗎？",

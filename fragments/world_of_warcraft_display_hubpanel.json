@@ -2,39 +2,39 @@
   "files": {
     "default": {
       "world_of_warcraft_display_hubpanel#WOW_HUB_PANEL_BACKGROUND_CLASSIC_BC_ANNIVERSARY": {
-        "hash": "e66e3d61c62761dab0bf3fe95b7b7d28",
+        "hash": "ebacf45d9f9c879eeaca669a27c9e8f4",
         "name": "resources/wow/hub_background_bc.webp"
       },
       "world_of_warcraft_display_hubpanel#WOW_HUB_PANEL_BACKGROUND_CLASSIC_ERA": {
-        "hash": "fc906b87d620854609ca26f191c5b109",
+        "hash": "22cd8350c4340295e13efd53d38da472",
         "name": "resources/wow/hub_background_classic.webp"
       },
       "world_of_warcraft_display_hubpanel#WOW_HUB_PANEL_BACKGROUND_CLASSIC_ERA_BASE": {
-        "hash": "fc906b87d620854609ca26f191c5b109",
+        "hash": "22cd8350c4340295e13efd53d38da472",
         "name": "resources/wow/hub_background_classic.webp"
       },
       "world_of_warcraft_display_hubpanel#WOW_HUB_PANEL_BACKGROUND_CLASSIC_ERA_HARDCORE": {
-        "hash": "590b6e4961bfd72ebb373743667f75a3",
+        "hash": "0a9c4e8bd09e42f73d2d300fde6fc033",
         "name": "resources/wow/hub_background_hardcore.webp"
       },
       "world_of_warcraft_display_hubpanel#WOW_HUB_PANEL_BACKGROUND_CLASSIC_ERA_SOD": {
-        "hash": "f3a5e78e2f8aea64795c5d16955e2e19",
+        "hash": "4c513186240ef501e224b2e8758a6fb9",
         "name": "resources/wow/hub_background_sod.webp"
       },
       "world_of_warcraft_display_hubpanel#WOW_HUB_PANEL_BACKGROUND_CLASSIC_MOP": {
-        "hash": "0f237f3a10de99ba1158112f32490c23",
+        "hash": "3d57ec87100669f016d15ad2d6a804d4",
         "name": "resources/wow/hub_background_mop.webp"
       },
       "world_of_warcraft_display_hubpanel#WOW_HUB_PANEL_BACKGROUND_CLASSIC_TITAN": {
-        "hash": "44dae3b27da6bce304ecf3af3099d2d0",
-        "name": "resources/wow/hub_background_clasic_titan.webp"
+        "hash": "ad439bdd408d628c070187f00aaff139",
+        "name": "resources/wow/hub_background_classic_titan.webp"
       },
       "world_of_warcraft_display_hubpanel#WOW_HUB_PANEL_BACKGROUND_FOREVER": {
-        "hash": "e56ddbe8ec4513595b2c8aa8b94f5adf",
+        "hash": "638a9d97fe5ecbfae11c9aa8ef573521",
         "name": "resources/wow/hub_background_forever.webp"
       },
       "world_of_warcraft_display_hubpanel#WOW_HUB_PANEL_BACKGROUND_MAINLINE": {
-        "hash": "67874f4d10ebb612f3f61d378882b8cb",
+        "hash": "a108ff72617de6b07b1d2b3752f52c87",
         "name": "resources/wow/hub_background_midnight.webp"
       },
       "world_of_warcraft_display_hubpanel#WOW_HUB_PANEL_LOGO_CLASSIC_BC_ANNIVERSARY": {

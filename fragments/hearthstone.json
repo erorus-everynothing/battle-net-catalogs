@@ -235,6 +235,7 @@
         "types": {
           "alpha": {
             "auto_favorite_on_grant": true,
+            "deprecated": true,
             "selector_display_name": "hearthstone#HS_NAME_ALPHA",
             "supported_regions": ["US", "CN"],
             "supports_starter_mode": false,
@@ -253,7 +254,12 @@
             "supports_starter_mode": false,
             "uid": "hs_event_1"
           },
-          "hs_rc": {"supported_regions": ["US", "EU", "KR", "CN"], "supports_starter_mode": false, "uid": "hs_rc"},
+          "hs_rc": {
+            "deprecated": true,
+            "supported_regions": ["US", "EU", "KR", "CN"],
+            "supports_starter_mode": false,
+            "uid": "hs_rc"
+          },
           "retail": {
             "quick_links": [
               {
@@ -305,12 +311,15 @@
         },
         {
           "actions": [{"add_product": {"product_id": {"id": "WTCG", "type": "hs_event_1"}}}],
-          "match": {"license_id": [311806, 1209990, 1217843]}
+          "match": {"license_id": [311806, 1209990, 1217843, 1217844]}
         },
-        {"actions": [{"add_product": {"product_id": {"id": "WTCG", "type": "alpha"}}}], "match": {"license_id": 69859}},
+        {
+          "actions": [{"add_product": {"product_id": {"id": "WTCG", "type": "alpha"}}}],
+          "match": {"license_id": [1217845, 69859]}
+        },
         {
           "actions": [{"add_product": {"product_id": {"id": "WTCG", "type": "hs_rc"}}}],
-          "match": {"license_id": 1013549}
+          "match": {"license_id": [1217846, 1013549]}
         }
       ]
     }

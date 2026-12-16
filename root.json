@@ -606,7 +606,12 @@
         ]
       }
     },
-    {"hash": "54432a1391851e914dee91e0da1ec11e", "name": "hearthstone"},
+    {"hash": "e7253dffb8c8dd40fa928ae78b392e4e", "name": "hearthstone"},
+    {
+      "hash": "903dbb14a9c22dc1a2b6f120bfb1260f",
+      "name": "hearthstone_alpha_not_deprecated",
+      "requires": {"licenses": [1217845], "type": "licenses"}
+    },
     {
       "hash": "db0d26cbcfe11adc28d452d42972bfe3",
       "name": "hearthstone_cn_region",
@@ -620,7 +625,12 @@
     {
       "hash": "4f9c7b3cea497d8553d82ba533909015",
       "name": "hearthstone_live_event_not_deprecated",
-      "requires": {"licenses": [1217843], "type": "licenses"}
+      "requires": {"licenses": [1217844], "type": "licenses"}
+    },
+    {
+      "hash": "33b086cb56ed1bd60e081a5004693fdf",
+      "name": "hearthstone_live_rc_not_deprecated",
+      "requires": {"licenses": [1217846], "type": "licenses"}
     },
     {
       "hash": "64d55490f9536050ac47197d7bfb0b9e",
@@ -1321,7 +1331,7 @@
         ]
       }
     },
-    {"hash": "b5d3a260461382c1254d2a9147cef66a", "name": "world_of_warcraft"},
+    {"hash": "40109c719383d314f06b9aeffbca3e0c", "name": "world_of_warcraft"},
     {
       "hash": "31100b5169ffc17150911f406b82cd91",
       "name": "world_of_warcraft_alphanotdeprecatedwithnewlicense",
@@ -1343,7 +1353,7 @@
       "requires": {"all_of": [{"licenses": [1134620], "type": "licenses"}, {"licenses": [1144770], "type": "licenses"}]}
     },
     {
-      "hash": "d22d6c67621447405544be55fae7f2d5",
+      "hash": "09c93f22444261d8f15a69d7282b83ad",
       "name": "world_of_warcraft_display_hubpanel",
       "requires": {"id": "hub_groups_enabled", "type": "feature"}
     },
