@@ -41,6 +41,18 @@
                 "id": "upgrade",
                 "label": "default#QUICK_LINK_UPGRADE_AVAILABLE",
                 "rank": 100
+              },
+              {
+                "action": {
+                  "external": true,
+                  "target": "external",
+                  "type": "url",
+                  "url": "https://worldofwarcraft.blizzard.com/worldsoul/armory"
+                },
+                "icon": "default#QUICK_LINK_ICON_WEBSITE",
+                "id": "armory",
+                "label": "world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY",
+                "rank": 104
               }
             ]
           },
@@ -52,6 +64,29 @@
                 "id": "patch_notes",
                 "label": "default#QUICK_LINK_PATCH_NOTES",
                 "rank": 101
+              },
+              {
+                "action": {
+                  "target": "shop",
+                  "type": "url",
+                  "url": "nydus://client/shop/family/world-of-warcraft-classic"
+                },
+                "icon": "default#QUICK_LINK_ICON_SHOP",
+                "id": "shop",
+                "label": "default#QUICK_LINK_SHOP",
+                "rank": 103
+              },
+              {
+                "action": {
+                  "external": true,
+                  "target": "external",
+                  "type": "url",
+                  "url": "https://worldofwarcraft.blizzard.com/classic/armory"
+                },
+                "icon": "default#QUICK_LINK_ICON_WEBSITE",
+                "id": "armory",
+                "label": "world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY",
+                "rank": 104
               }
             ]
           },
@@ -67,6 +102,17 @@
               {
                 "action": {
                   "target": "shop",
+                  "type": "url",
+                  "url": "nydus://client/shop/family/world-of-warcraft-classic"
+                },
+                "icon": "default#QUICK_LINK_ICON_SHOP",
+                "id": "shop",
+                "label": "default#QUICK_LINK_SHOP",
+                "rank": 103
+              },
+              {
+                "action": {
+                  "target": "shop",
                   "type": "upgrade",
                   "url": "nydus://client/shop/product/world-of-warcraft-burning-crusade-classic-anniversary-edition-upgrades"
                 },
@@ -75,6 +121,18 @@
                 "id": "upgrade_available",
                 "label": "default#QUICK_LINK_UPGRADE_AVAILABLE",
                 "rank": 100
+              },
+              {
+                "action": {
+                  "external": true,
+                  "target": "external",
+                  "type": "url",
+                  "url": "https://worldofwarcraft.blizzard.com/classicann/armory"
+                },
+                "icon": "default#QUICK_LINK_ICON_WEBSITE",
+                "id": "armory",
+                "label": "world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY",
+                "rank": 104
               }
             ]
           },
@@ -86,6 +144,29 @@
                 "id": "patch_notes",
                 "label": "default#QUICK_LINK_PATCH_NOTES",
                 "rank": 101
+              },
+              {
+                "action": {
+                  "target": "shop",
+                  "type": "url",
+                  "url": "nydus://client/shop/family/world-of-warcraft-classic"
+                },
+                "icon": "default#QUICK_LINK_ICON_SHOP",
+                "id": "shop",
+                "label": "default#QUICK_LINK_SHOP",
+                "rank": 103
+              },
+              {
+                "action": {
+                  "external": true,
+                  "target": "external",
+                  "type": "url",
+                  "url": "https://worldofwarcraft.blizzard.com/classic1x/armory"
+                },
+                "icon": "default#QUICK_LINK_ICON_WEBSITE",
+                "id": "armory",
+                "label": "world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY",
+                "rank": 104
               }
             ]
           },
@@ -119,6 +200,18 @@
                 "id": "shop",
                 "label": "default#QUICK_LINK_SHOP",
                 "rank": 103
+              },
+              {
+                "action": {
+                  "external": true,
+                  "target": "external",
+                  "type": "url",
+                  "url": "https://worldofwarcraft.blizzard.com/forever/armory"
+                },
+                "icon": "default#QUICK_LINK_ICON_WEBSITE",
+                "id": "armory",
+                "label": "world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY",
+                "rank": 104
               }
             ]
           }
@@ -127,6 +220,18 @@
       "id": "WoW"
     }
   ],
-  "strings": {},
+  "strings": {
+    "deDE": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "Arsenal"},
+    "default": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "Armory"},
+    "esES": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "Armería"},
+    "esMX": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "Armería"},
+    "frFR": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "Armurerie"},
+    "itIT": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "Armeria"},
+    "koKR": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "전투정보실"},
+    "ptBR": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "Armaria"},
+    "ruRU": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "Оружейная"},
+    "zhCN": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "英雄榜"},
+    "zhTW": {"world_of_warcraft_quicklinks_hubpanel_row#QUICK_LINK_ARMORY": "軍械庫"}
+  },
   "version": 30
 }
