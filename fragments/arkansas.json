@@ -171,7 +171,7 @@
         "supported_regions": ["GLOBAL"],
         "supports_language_selection": false,
         "supports_starter_mode": false,
-        "tab_order": 9,
+        "tab_order": 10,
         "title_id": 4280907,
         "types": {
           "artbook": {

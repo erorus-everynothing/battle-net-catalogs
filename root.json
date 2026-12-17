@@ -177,7 +177,7 @@
   },
   "fragment_id": "default",
   "fragments": [
-    {"hash": "5ee60e656715ba884098d2b159349dbb", "name": "anbs"},
+    {"hash": "76b70a47c5580b51d670782b40bd3454", "name": "anbs"},
     {
       "hash": "70070f0c3c7dc34de83a7788a10c2a56",
       "name": "anbs_cndefault",
@@ -266,7 +266,7 @@
         ]
       }
     },
-    {"hash": "e176997ee09c40062c78279a89465e93", "name": "arkansas"},
+    {"hash": "9d608d6346a24ec296ee506f3c21257e", "name": "arkansas"},
     {
       "hash": "2b2b3c90e7114fcf03b63616fd2dfe73",
       "name": "arkansas_gamepass",
@@ -292,7 +292,7 @@
         ]
       }
     },
-    {"hash": "5c925fdfb58fd3b3b9e87c54302e1958", "name": "auks"},
+    {"hash": "dbaaa63bb8a7df8c6ce0a410afadfc94", "name": "auks"},
     {
       "hash": "09efdd127784946cfd597b2f029aecf9",
       "name": "auks_alphadeprecationoverride",
@@ -357,7 +357,7 @@
         ]
       }
     },
-    {"hash": "5c2c3721410b2237b95272626b9ad373", "name": "battle.net"},
+    {"hash": "334c51e5d07ec42381a7f230cbf4d499", "name": "battle.net"},
     {"hash": "45d6df58fc68211ec871759788b8feca", "name": "btlr"},
     {
       "hash": "2b58f712d8f51324b486c75f67f44fde",
@@ -434,7 +434,7 @@
       }
     },
     {"hash": "0919d43133f040e172581d02e599d7bb", "name": "draco"},
-    {"hash": "e4850b25e24da2dd08bc315f46d45d19", "name": "fenris"},
+    {"hash": "2357f2009055bc1ee43accedcc480209", "name": "fenris"},
     {
       "hash": "c68f4dc71adbe25a3c87f65ba08bd542",
       "name": "fenris_cn",
@@ -606,7 +606,7 @@
         ]
       }
     },
-    {"hash": "e7253dffb8c8dd40fa928ae78b392e4e", "name": "hearthstone"},
+    {"hash": "6206f419b1b0cc3cbbc75ceca2d7abab", "name": "hearthstone"},
     {
       "hash": "903dbb14a9c22dc1a2b6f120bfb1260f",
       "name": "hearthstone_alpha_not_deprecated",
@@ -647,7 +647,7 @@
         ]
       }
     },
-    {"hash": "2988ac095b1cbd8de639ad5aca4f7ef2", "name": "heroes"},
+    {"hash": "8751e96bbecbcec384d8c5791e92696d", "name": "heroes"},
     {
       "hash": "6710d95df3d923e777df8f4cd966976b",
       "name": "heroes_gamepass",
@@ -723,13 +723,13 @@
         ]
       }
     },
-    {"hash": "4a94f0c1d8a8b31d3a9070529edfa6b6", "name": "lyra"},
+    {"hash": "8f88f5100aca924dbbdc870ea9c94381", "name": "lyra"},
     {
       "hash": "c6d9572da345a9beebc3f8fe8222f79c",
       "name": "lyra_data_sharing_consent",
       "requires": {"exclude": ["CHN"], "type": "account_country"}
     },
-    {"hash": "8e661b33791981d03eb78fad9a1eeae5", "name": "malb"},
+    {"hash": "f119cb4368dc5f5444db7f4ec15532bf", "name": "malb"},
     {
       "hash": "8f732eb479eaa7c121a7573456ec6485",
       "name": "malb_data_sharing_consent",
@@ -896,7 +896,7 @@
         ]
       }
     },
-    {"hash": "df2027888bba783174ee3221c8fc5df0", "name": "overwatch"},
+    {"hash": "d1f6d638ed6ee95e07f96afd04d9da1d", "name": "overwatch"},
     {
       "hash": "d5a8ca3c879997ca4b90440f64109d57",
       "name": "overwatch_cn_assets_links_overrides",

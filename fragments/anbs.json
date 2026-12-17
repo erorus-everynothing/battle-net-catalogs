@@ -171,6 +171,7 @@
         "install_background": "anbs#ANUBIS_INSTALL_BACKGROUND",
         "key_art": "anbs#ANUBIS_KEY_ART",
         "logo": "anbs#ANUBIS_LOGO",
+        "milestone": {"state": "new"},
         "misc_flags": ["play_for_free"],
         "mobile_qr_code": "anbs#ANUBIS_QR_CODE",
         "mobile_qr_code_text": "default#MOBILE_QR_CODE_DOWNLOAD",
@@ -251,7 +252,7 @@
         "supported_regions": ["US", "EU", "KR"],
         "supports_language_selection": false,
         "supports_starter_mode": true,
-        "tab_order": 14,
+        "tab_order": 6,
         "title_id": 1095647827,
         "types": {
           "dev": {

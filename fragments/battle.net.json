@@ -173,22 +173,6 @@
     },
     {"id": "whisper_voice", "requires": true},
     {
-      "id": "wowf_promo_tab",
-      "requires": {"all_of": [{"begin": "2026-11-04T23:00:00Z", "end": "2026-11-11T23:00:00Z", "type": "server_time"}]}
-    },
-    {
-      "disabled_tag": "anniversary_promo_tab_disabled",
-      "id": "anniversary_promo_tab",
-      "requires": {
-        "all_of": [
-          {"begin": "2026-12-08T18:00:00Z", "end": "2027-01-06T18:00:00Z", "type": "server_time"},
-          {"exclude": "CN", "type": "login_region"},
-          {"fraction": 0.95, "type": "random_sample"}
-        ]
-      },
-      "tag": "anniversary_promo_tab_enabled"
-    },
-    {
       "id": "cui_sales_section",
       "requires": {"begin": "2026-12-17T18:00:00Z", "end": "2027-01-06T18:00:00Z", "type": "server_time"}
     },
@@ -211,6 +195,17 @@
           {"id": "external_license_game_pass_standard", "type": "feature"}
         ]
       }
+    },
+    {
+      "id": "sale_tab",
+      "requires": {
+        "none_of": [
+          {"include": ["RUS", "BLR"], "type": "account_country"},
+          {"include": ["RU", "BY"], "type": "geoip_country"},
+          {"include": "CN", "type": "login_region"}
+        ]
+      },
+      "tag": "anniversary_sale_30"
     }
   ],
   "files": {
