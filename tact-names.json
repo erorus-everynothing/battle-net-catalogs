@@ -2393,6 +2393,14 @@
     "logo": "resources/overwatch/logo_ow_enUS.png",
     "background": "resources/overwatch/background_ow_beta.png"
   },
+  "prott": {
+    "tact": "prott",
+    "agent": "prometheus_technical_test",
+    "base": "Overwatch",
+    "type": "Overwatch Technical Test",
+    "logo": "resources/overwatch/logo_ow_enUS.png",
+    "background": "resources/overwatch/background_ow_beta.png"
+  },
   "proutr": {
     "tact": "proutr",
     "agent": "prometheus_user_test",

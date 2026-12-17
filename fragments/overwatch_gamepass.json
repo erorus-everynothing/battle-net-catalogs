@@ -16,7 +16,10 @@
             "type": "button"
           }
         ],
-        "types": {"retail": {"badges": [{"hidden": false, "id": "game_pass"}]}}
+        "types": {
+          "retail": {"badges": [{"hidden": false, "id": "game_pass"}]},
+          "technical_test": {"badges": [{"hidden": false, "id": "game_pass"}]}
+        }
       },
       "id": "Pro"
     }

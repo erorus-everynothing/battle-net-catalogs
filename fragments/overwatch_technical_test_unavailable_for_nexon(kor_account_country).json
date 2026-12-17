@@ -1,0 +1,7 @@
+{
+  "fragment_id": "overwatch_technical_test_unavailable_for_nexon(kor_account_country)",
+  "products": [
+    {"base": {"types": {"technical_test": {"region_permission_flags": {"default": "disabled_invisible"}}}}, "id": "Pro"}
+  ],
+  "version": 30
+}

@@ -896,7 +896,7 @@
         ]
       }
     },
-    {"hash": "d1f6d638ed6ee95e07f96afd04d9da1d", "name": "overwatch"},
+    {"hash": "e5944ed46e2f5279006d046c08f6b93b", "name": "overwatch"},
     {
       "hash": "d5a8ca3c879997ca4b90440f64109d57",
       "name": "overwatch_cn_assets_links_overrides",
@@ -913,7 +913,7 @@
       "requires": {"platform": "mac", "type": "platform"}
     },
     {
-      "hash": "768717ad8e38e193d5ca429990ff303d",
+      "hash": "d86a00cee3450a48939468c19dfe5962",
       "name": "overwatch_gamepass",
       "requires": {
         "all_of": [
@@ -950,6 +950,11 @@
     {
       "hash": "970af5e5558526fb8d9f4af01b82b995",
       "name": "overwatch_tact_branch_country_override",
+      "requires": {"include": ["KOR"], "type": "account_country"}
+    },
+    {
+      "hash": "d1212d3ab8b23a39b29351f2bdddd4a5",
+      "name": "overwatch_technical_test_unavailable_for_nexon(kor_account_country)",
       "requires": {"include": ["KOR"], "type": "account_country"}
     },
     {
